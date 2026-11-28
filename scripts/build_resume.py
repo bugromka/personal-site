@@ -67,14 +67,9 @@ story += [para('IT и тестирование', 'HeadingRu')]
 for title, meta, desc in activity:
     if title in ['Эксперты ВКонтакте', 'VK Testers', 'VK Crowd']:
         story.append(para(f'{title} · {meta} · {desc}'))
-story += [PageBreak(), para('Образование и навыки', 'NameRu')]
+story += [PageBreak(), para('Образование', 'NameRu')]
 for card in extract_cards('education.html'):
     story.append(item(*card))
-story.append(para('Самообразование и навыки', 'HeadingRu'))
-education = (ROOT / 'education.html').read_text()
-skills = re.search(r'<section class="content-panel skills">(.*?)</section>', education, re.S)[1]
-for skill in re.findall(r'<li>(.*?)</li>', skills, re.S):
-    story.append(para('• ' + clean(skill)))
 story += [para('Дополнительная деятельность', 'HeadingRu'),
           para('Волонтёрство и активизм: ЯПомогу, «От сердца к сердцу», первичные отделения Движения Первых. Подробная история проектов и ссылки — на сайте.')]
 
