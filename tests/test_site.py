@@ -1,0 +1,121 @@
+"""Dependency-free static-site checks: python3 -m unittest discover -s tests -v."""
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urlsplit, unquote
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+PAGES = ['index', 'about', 'activity', 'education', 'games', 'blog']
+VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
+
+
+class Document(HTMLParser):
+    def __init__(self, text):
+        super().__init__(convert_charrefs=True)
+        self.tags = []
+        self.stack = []
+        self.errors = []
+        self.feed(text)
+        if self.stack:
+            self.errors.append(f'Unclosed tags: {self.stack}')
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        self.tags.append((tag, attrs))
+        if tag not in VOID:
+            self.stack.append(tag)
+
+    def handle_endtag(self, tag):
+        if tag in VOID:
+            return
+        if not self.stack or self.stack[-1] != tag:
+            self.errors.append(f'Unexpected closing tag: {tag}, stack: {self.stack}')
+        else:
+            self.stack.pop()
+
+    def select(self, tag=None, **attrs):
+        return [a for t, a in self.tags if (tag is None or t == tag)
+                and all(a.get(k) == v for k, v in attrs.items())]
+
+
+class SiteTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.text = {k: (ROOT / f'{k}.html').read_text() for k in PAGES}
+        cls.docs = {k: Document(v) for k, v in cls.text.items()}
+
+    def test_balanced_html_and_unique_ids(self):
+        for key, doc in self.docs.items():
+            with self.subTest(page=key):
+                self.assertEqual(doc.errors, [])
+                ids = [a['id'] for _, a in doc.tags if 'id' in a]
+                self.assertEqual(len(ids), len(set(ids)))
+                self.assertEqual(len(doc.select('h1')), 1)
+
+    def test_shared_layout_and_metadata(self):
+        for key, doc in self.docs.items():
+            with self.subTest(page=key):
+                self.assertEqual(len(doc.select('a', **{'aria-current': 'page'})), 1)
+                for p in PAGES:
+                    self.assertTrue(doc.select('a', href=f'{p}.html'))
+                self.assertTrue(doc.select('button', **{'class': 'theme-toggle'}))
+                self.assertTrue(doc.select('meta', property='og:image'))
+                self.assertTrue(doc.select('link', rel='canonical'))
+                self.assertIn('© Бугаенко Роман Сергеевич, 2026', self.text[key])
+                self.assertIn('Использование материалов, размещённых на этом сайте, возможно только при обязательном указании автора и ссылки на источник.', ' '.join(self.text[key].split()))
+                self.assertNotIn('Наверх ↑', self.text[key])
+
+    def test_local_links_and_fragments(self):
+        for key, doc in self.docs.items():
+            for tag, attrs in doc.tags:
+                for attr in ['href', 'src']:
+                    value = attrs.get(attr)
+                    if not value:
+                        continue
+                    url = urlsplit(value)
+                    if url.scheme or url.netloc:
+                        if tag == 'a' and attrs.get('target') == '_blank':
+                            self.assertIn('noopener', attrs.get('rel', ''))
+                        continue
+                    path = ROOT / unquote(url.path) if url.path else ROOT / f'{key}.html'
+                    with self.subTest(page=key, url=value):
+                        self.assertTrue(path.is_file(), f'Missing {path}')
+                        if url.fragment and path.suffix == '.html':
+                            target = Document(path.read_text())
+                            self.assertTrue(target.select(id=unquote(url.fragment)))
+
+    def test_game_collection(self):
+        doc = self.docs['games']
+        covers = doc.select('img', **{'class': 'game__cover'})
+        self.assertEqual(len(covers), 28)
+        self.assertEqual(len({a['src'] for a in covers}), 28)
+        self.assertTrue(all(a['src'].startswith('assets/images/games/') for a in covers))
+        self.assertEqual(len(doc.select('p', **{'class': 'game__year'})), 28)
+        self.assertEqual(len(doc.select('p', **{'class': 'game__dev'})), 28)
+        self.assertEqual(len(doc.select('p', **{'class': 'game__note'})), 4)
+        self.assertIn('Mmoclassic Entertainment', self.text['games'])
+        self.assertTrue(doc.select('a', href='https://pwclassic.ru/'))
+
+    def test_projects_and_links(self):
+        doc = self.docs['activity']
+        self.assertEqual(len(doc.select('article', **{'class': 'card'})), 19)
+        self.assertEqual(len(doc.select('section', **{'class': 'category'})), 5)
+        for url in ['https://max.ru/channel_tilkursk', 'https://max.ru/channel_yacluster_kryak',
+                    'https://max.ru/channel_mediaschuledyujm', 'https://www.cdtkursk-dyuym.ru/',
+                    'https://www.yacluster-kryak.ru/', 'https://www.mmoson.space/ru/index.html',
+                    'https://max.ru/join/DbYLip_YebUk3fnnJGZQdN4dJIPg2SgzgGGDhLxFqfQ',
+                    'https://n.maps.yandex.ru/#!/users/bugromka2?z=17&ll=49.686728%2C58.593976&l=nk%23sat']:
+            self.assertTrue(doc.select('a', href=url), url)
+
+    def test_content_and_pdf(self):
+        self.assertEqual(len(self.docs['education'].select('article', **{'class': 'card'})), 7)
+        self.assertEqual(len(self.docs['blog'].select('span', **{'class': 'status'})), 4)
+        self.assertNotIn('<time', self.text['blog'])  # Planned topics aren't published articles.
+        self.assertEqual(self.text['index'].count('class="card__title"'), 9)
+        pdf = ROOT / 'assets/documents/roman-bugaenko-resume.pdf'
+        self.assertTrue(pdf.read_bytes().startswith(b'%PDF-'))
+        self.assertTrue(self.docs['index'].select('a', href=str(pdf.relative_to(ROOT))))
+
+
+if __name__ == '__main__':
+    unittest.main()
