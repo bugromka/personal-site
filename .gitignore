@@ -1,1 +1,4 @@
 image-search/
+__pycache__/
+.venv/
+node_modules/
