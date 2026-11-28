@@ -58,6 +58,7 @@ class SiteTests(unittest.TestCase):
                 self.assertEqual(len(doc.select('a', **{'aria-current': 'page'})), 1)
                 for p in PAGES:
                     self.assertTrue(doc.select('a', href=f'{p}.html'))
+                self.assertFalse(doc.select('span', **{'class': 'header__name'}))
                 self.assertTrue(doc.select('button', **{'class': 'theme-toggle'}))
                 self.assertTrue(doc.select('meta', property='og:image'))
                 self.assertTrue(doc.select('link', rel='canonical'))
