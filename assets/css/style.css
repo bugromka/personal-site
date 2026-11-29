@@ -748,27 +748,6 @@ body {
   line-height: 1.5;
   color: var(--text);
 }
-.blog-cards {
-  margin-top: 32px;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-.blog-cards .card__title {
-  font-size: 22px;
-}
-.blog-cards .card__summary {
-  margin: 14px 0 0;
-  color: var(--muted);
-}
-.status {
-  display: inline-block;
-  padding: 4px 12px;
-  border-radius: 999px;
-  background: var(--accent-soft);
-  color: var(--accent-hover);
-  margin-bottom: 18px;
-  font-size: 13px;
-  font-weight: 700;
-}
 @media (max-width: 720px) {
   .site-header {
     position: static;
@@ -797,8 +776,7 @@ body {
     font-size: 12px;
     padding: 8px 10px;
   }
-  .content-grid,
-  .blog-cards {
+  .content-grid {
     grid-template-columns: 1fr;
   }
   .content-panel {
