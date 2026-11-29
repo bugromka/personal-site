@@ -5,7 +5,7 @@ const base = (process.env.SITE_URL || "http://127.0.0.1:8000").replace(
   /\/$/,
   "",
 );
-const pages = ["index", "about", "activity", "education", "games", "blog"];
+const pages = ["index", "about", "activity", "education", "games"];
 
 (async () => {
   const browser = await chromium.launch({
@@ -111,7 +111,7 @@ const pages = ["index", "about", "activity", "education", "games", "blog"];
     const r = await nojs.newPage();
     await r.goto(`${base}/index.html`);
     assert.equal(await r.locator(".theme-toggle").isVisible(), false);
-    assert.equal(await r.locator("nav a").count(), 7);
+    assert.equal(await r.locator("nav a").count(), 6);
 
     const blocked = await browser.newContext();
     await blocked.addInitScript(() => {
@@ -131,7 +131,7 @@ const pages = ["index", "about", "activity", "education", "games", "blog"];
     );
     assert.equal(errors.length, 0, errors.join("\n"));
     console.log(
-      "PASS: 6 pages × 4 widths × 2 themes, images, navigation, persistence, PDF download, no JS, blocked storage.",
+      "PASS: 5 pages × 4 widths × 2 themes, images, navigation, persistence, PDF download, no JS, blocked storage.",
     );
   } finally {
     await browser.close();

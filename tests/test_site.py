@@ -5,7 +5,7 @@ from urllib.parse import urlsplit, unquote
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = ['index', 'about', 'activity', 'education', 'games', 'blog']
+PAGES = ['index', 'about', 'activity', 'education', 'games']
 VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
 
 
@@ -116,8 +116,9 @@ class SiteTests(unittest.TestCase):
         self.assertIn('Duolingo', self.text['education'])
         self.assertNotIn('Оценка — 60', self.text['education'])
         self.assertTrue(self.docs['education'].select('a', href='https://www.duolingo.com/profile/bugromka'))
-        self.assertEqual(len(self.docs['blog'].select('span', **{'class': 'status'})), 4)
-        self.assertNotIn('<time', self.text['blog'])  # Planned topics aren't published articles.
+        self.assertFalse((ROOT / 'blog.html').exists())
+        for doc in self.docs.values():
+            self.assertFalse(doc.select('a', href='blog.html'))
         self.assertEqual(self.text['index'].count('class="card__title"'), 9)
         pdf = ROOT / 'assets/documents/roman-bugaenko-resume.pdf'
         self.assertTrue(pdf.read_bytes().startswith(b'%PDF-'))
