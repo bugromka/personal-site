@@ -109,7 +109,10 @@ class SiteTests(unittest.TestCase):
             self.assertTrue(doc.select('a', href=url), url)
 
     def test_content_and_pdf(self):
-        self.assertEqual(len(self.docs['education'].select('article', **{'class': 'card'})), 7)
+        self.assertEqual(len(self.docs['education'].select('article', **{'class': 'card'})), 8)
+        self.assertTrue(self.docs['education'].select('img', src='assets/images/duolingo.png'))
+        self.assertIn('Duolingo', self.text['education'])
+        self.assertIn('Оценка — 60', self.text['education'])
         self.assertEqual(len(self.docs['blog'].select('span', **{'class': 'status'})), 4)
         self.assertNotIn('<time', self.text['blog'])  # Planned topics aren't published articles.
         self.assertEqual(self.text['index'].count('class="card__title"'), 9)
