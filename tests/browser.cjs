@@ -111,7 +111,7 @@ const pages = ["index", "about", "activity", "education", "games", "movies"];
     const r = await nojs.newPage();
     await r.goto(`${base}/index.html`);
     assert.equal(await r.locator(".theme-toggle").isVisible(), false);
-    assert.equal(await r.locator("nav a").count(), 7);
+    assert.equal(await r.locator("nav a").count(), 6);
 
     const blocked = await browser.newContext();
     await blocked.addInitScript(() => {
