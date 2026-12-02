@@ -111,10 +111,10 @@ class SiteTests(unittest.TestCase):
 
     def test_movie_collection(self):
         doc = self.docs['movies']
-        self.assertEqual(len(doc.select('img', **{'class': 'game__cover'})), 6)
-        self.assertEqual(len(doc.select('p', **{'class': 'game__year'})), 6)
+        self.assertEqual(len(doc.select('img', **{'class': 'game__cover'})), 9)
+        self.assertEqual(len(doc.select('p', **{'class': 'game__year'})), 9)
         self.assertTrue(doc.select('a', href='https://www.kinopoisk.ru/film/11826135/?socialAlias=YnVncm9ta2E%3D'))
-        for title in ['Кухня', 'Сто лет тому вперёд', 'Простоквашино', 'Винни-Пух', 'Лифт в прошлое']:
+        for title in ['Кухня', 'Сто лет тому вперёд', 'Простоквашино', 'Винни-Пух', 'Лифт в прошлое', 'Трое из Простоквашино', 'Каникулы в Простоквашино', 'Зима в Простоквашино', 'Весна в Простоквашино']:
             self.assertIn(title, self.text['movies'])
         for cover in doc.select('img', **{'class': 'game__cover'}):
             self.assertTrue(cover['src'].startswith('assets/images/movies/'))
