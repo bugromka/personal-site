@@ -5,7 +5,7 @@ from urllib.parse import urlsplit, unquote
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = ['index', 'about', 'activity', 'education', 'games']
+PAGES = ['index', 'about', 'activity', 'education', 'games', 'movies']
 VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
 
 
@@ -107,6 +107,16 @@ class SiteTests(unittest.TestCase):
                     'https://max.ru/join/DbYLip_YebUk3fnnJGZQdN4dJIPg2SgzgGGDhLxFqfQ',
                     'https://n.maps.yandex.ru/#!/users/bugromka2?z=17&ll=49.686728%2C58.593976&l=nk%23sat']:
             self.assertTrue(doc.select('a', href=url), url)
+
+    def test_movie_collection(self):
+        doc = self.docs['movies']
+        self.assertEqual(len(doc.select('img', **{'class': 'game__cover'})), 6)
+        self.assertEqual(len(doc.select('p', **{'class': 'game__year'})), 6)
+        self.assertTrue(doc.select('a', href='https://www.kinopoisk.ru/film/11826135/?socialAlias=YnVncm9ta2E%3D'))
+        for title in ['Кухня', 'Сто лет тому вперёд', 'Простоквашино', 'Винни-Пух', 'Лифт в прошлое']:
+            self.assertIn(title, self.text['movies'])
+        for cover in doc.select('img', **{'class': 'game__cover'}):
+            self.assertTrue(cover['src'].startswith('assets/images/movies/'))
 
     def test_content_and_pdf(self):
         self.assertEqual(len(self.docs['education'].select('article', **{'class': 'card'})), 9)
