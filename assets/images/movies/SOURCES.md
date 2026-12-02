@@ -21,3 +21,25 @@
 - `kholop.jpg`: https://kino.mail.ru/cinema/movies/920808_holop/ — постер «Холоп» (2019), локальная копия 300×450.
 - `cyber-village.jpg`: https://soyuz.ru/news/26051 — постер «Кибердеревня» (2023), локальная копия 300×450.
 - `kholop-2.jpg`: https://kino.mail.ru/cinema/movies/935210_holop_2/ — постер «Холоп 2» (2024), локальная копия 300×450.
+
+## Ссылки карточек
+
+Все 15 карточек раздела ведут на Кинопоиск; источники постеров выше не изменены.
+Ссылки сверены с поисковой выдачей Кинопоиска и фильмографиями; для «Трое из Простоквашино» и «Лифт в прошлое» сохранены ссылки пользователя.
+«Винни-Пух» — карточка трилогии, ссылка ведёт на первый мультфильм (1969).
+
+- `winnie-pooh`: https://www.kinopoisk.ru/film/45779/
+- `prostokvashino-classic`: https://www.kinopoisk.ru/film/42326/?socialAlias=YnVncm9ta2E%3D
+- `prostokvashino-holidays`: https://www.kinopoisk.ru/film/256551/
+- `prostokvashino-winter`: https://www.kinopoisk.ru/film/256566/
+- `prostokvashino-spring`: https://www.kinopoisk.ru/film/1255119/
+- `kitchen`: https://www.kinopoisk.ru/series/687595/
+- `hotel-eleon`: https://www.kinopoisk.ru/series/988784/
+- `prostokvashino`: https://www.kinopoisk.ru/series/1115407/
+- `grand`: https://www.kinopoisk.ru/film/grand-2018-1171652/
+- `senya-fedya`: https://www.kinopoisk.ru/series/1171650/
+- `kholop`: https://www.kinopoisk.ru/film/1183582/
+- `cyber-village`: https://www.kinopoisk.ru/series/5019944/
+- `hundred-years`: https://www.kinopoisk.ru/film/1334852/
+- `kholop-2`: https://www.kinopoisk.ru/film/5047468/
+- `lift`: https://www.kinopoisk.ru/film/11826135/?socialAlias=YnVncm9ta2E%3D

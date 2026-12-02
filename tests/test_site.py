@@ -116,6 +116,24 @@ class SiteTests(unittest.TestCase):
         self.assertTrue(doc.select('a', href='https://www.kinopoisk.ru/film/11826135/?socialAlias=YnVncm9ta2E%3D'))
         for title in ['Кухня', 'Сто лет тому вперёд', 'Простоквашино', 'Винни-Пух', 'Лифт в прошлое', 'Трое из Простоквашино', 'Каникулы в Простоквашино', 'Зима в Простоквашино', 'Весна в Простоквашино', 'Кибердеревня', 'Холоп', 'Холоп 2', 'Отель Элеон', 'Гранд', '#СеняФедя']:
             self.assertIn(title, self.text['movies'])
+        movie_links = [a['href'] for a in doc.select('a', **{'class': 'game'})]
+        self.assertEqual(len(movie_links), 15)
+        self.assertEqual(len(set(movie_links)), 15)
+        self.assertIn('https://www.kinopoisk.ru/film/45779/', movie_links)
+        self.assertIn('https://www.kinopoisk.ru/film/42326/?socialAlias=YnVncm9ta2E%3D', movie_links)
+        self.assertIn('https://www.kinopoisk.ru/film/256551/', movie_links)
+        self.assertIn('https://www.kinopoisk.ru/film/256566/', movie_links)
+        self.assertIn('https://www.kinopoisk.ru/film/1255119/', movie_links)
+        self.assertIn('https://www.kinopoisk.ru/series/687595/', movie_links)
+        self.assertIn('https://www.kinopoisk.ru/series/988784/', movie_links)
+        self.assertIn('https://www.kinopoisk.ru/series/1115407/', movie_links)
+        self.assertIn('https://www.kinopoisk.ru/film/grand-2018-1171652/', movie_links)
+        self.assertIn('https://www.kinopoisk.ru/series/1171650/', movie_links)
+        self.assertIn('https://www.kinopoisk.ru/film/1183582/', movie_links)
+        self.assertIn('https://www.kinopoisk.ru/series/5019944/', movie_links)
+        self.assertIn('https://www.kinopoisk.ru/film/1334852/', movie_links)
+        self.assertIn('https://www.kinopoisk.ru/film/5047468/', movie_links)
+        self.assertIn('https://www.kinopoisk.ru/film/11826135/?socialAlias=YnVncm9ta2E%3D', movie_links)
         for cover in doc.select('img', **{'class': 'game__cover'}):
             self.assertTrue(cover['src'].startswith('assets/images/movies/'))
 
