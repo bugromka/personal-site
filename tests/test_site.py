@@ -59,6 +59,7 @@ class SiteTests(unittest.TestCase):
                 for p in PAGES:
                     self.assertTrue(doc.select('a', href=f'{p}.html'))
                 self.assertFalse(doc.select('span', **{'class': 'header__name'}))
+                self.assertFalse(doc.select('a', href='index.html#contacts'))
                 self.assertTrue(doc.select('button', **{'class': 'theme-toggle'}))
                 self.assertTrue(doc.select('meta', property='og:image'))
                 self.assertTrue(doc.select('link', rel='canonical'))
