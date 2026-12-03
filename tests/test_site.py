@@ -111,14 +111,14 @@ class SiteTests(unittest.TestCase):
 
     def test_movie_collection(self):
         doc = self.docs['movies']
-        self.assertEqual(len(doc.select('img', **{'class': 'game__cover'})), 17)
-        self.assertEqual(len(doc.select('p', **{'class': 'game__year'})), 17)
+        self.assertEqual(len(doc.select('img', **{'class': 'game__cover'})), 25)
+        self.assertEqual(len(doc.select('p', **{'class': 'game__year'})), 25)
         self.assertTrue(doc.select('a', href='https://www.kinopoisk.ru/film/11826135/?socialAlias=YnVncm9ta2E%3D'))
         for title in ['Кухня', 'Сто лет тому вперёд', 'Простоквашино', 'Винни-Пух', 'Лифт в прошлое', 'Трое из Простоквашино', 'Каникулы в Простоквашино', 'Зима в Простоквашино', 'Весна в Простоквашино', 'Кибердеревня', 'Холоп', 'Холоп 2', 'Отель Элеон', 'Гранд', '#СеняФедя', 'Кибердеревня. Новый год', 'Кибердеревня 2']:
             self.assertIn(title, self.text['movies'])
         movie_links = [a['href'] for a in doc.select('a', **{'class': 'game'})]
-        self.assertEqual(len(movie_links), 17)
-        self.assertEqual(len(set(movie_links)), 17)
+        self.assertEqual(len(movie_links), 25)
+        self.assertEqual(len(set(movie_links)), 25)
         self.assertIn('https://www.kinopoisk.ru/film/45779/', movie_links)
         self.assertIn('https://www.kinopoisk.ru/film/42326/?socialAlias=YnVncm9ta2E%3D', movie_links)
         self.assertIn('https://www.kinopoisk.ru/film/256551/', movie_links)
@@ -136,6 +136,22 @@ class SiteTests(unittest.TestCase):
         self.assertIn('https://www.kinopoisk.ru/film/11826135/?socialAlias=YnVncm9ta2E%3D', movie_links)
         self.assertIn('https://www.kinopoisk.ru/film/5413371/', movie_links)
         self.assertIn('https://www.kinopoisk.ru/series/5019944/season-2/', movie_links)
+        self.assertIn('Гарри Поттер и философский камень', self.text['movies'])
+        self.assertIn('https://www.kinopoisk.ru/film/689/', movie_links)
+        self.assertIn('Гарри Поттер и Тайная комната', self.text['movies'])
+        self.assertIn('https://www.kinopoisk.ru/film/688/', movie_links)
+        self.assertIn('Гарри Поттер и узник Азкабана', self.text['movies'])
+        self.assertIn('https://www.kinopoisk.ru/film/322/', movie_links)
+        self.assertIn('Гарри Поттер и Кубок огня', self.text['movies'])
+        self.assertIn('https://www.kinopoisk.ru/film/8408/', movie_links)
+        self.assertIn('Гарри Поттер и Орден Феникса', self.text['movies'])
+        self.assertIn('https://www.kinopoisk.ru/film/48356/', movie_links)
+        self.assertIn('Гарри Поттер и Принц-полукровка', self.text['movies'])
+        self.assertIn('https://www.kinopoisk.ru/film/89515/', movie_links)
+        self.assertIn('Гарри Поттер и Дары Смерти: Часть I', self.text['movies'])
+        self.assertIn('https://www.kinopoisk.ru/film/276762/', movie_links)
+        self.assertIn('Гарри Поттер и Дары Смерти: Часть II', self.text['movies'])
+        self.assertIn('https://www.kinopoisk.ru/film/407636/', movie_links)
         for cover in doc.select('img', **{'class': 'game__cover'}):
             self.assertTrue(cover['src'].startswith('assets/images/movies/'))
 
