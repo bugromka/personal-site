@@ -24,7 +24,7 @@
 
 ## Ссылки карточек
 
-Все 25 карточек раздела ведут на Кинопоиск; источники постеров выше не изменены.
+Все 27 карточек раздела ведут на Кинопоиск; источники постеров выше не изменены.
 Ссылки сверены с поисковой выдачей Кинопоиска и фильмографиями; для «Трое из Простоквашино» и «Лифт в прошлое» сохранены ссылки пользователя.
 «Винни-Пух» — карточка трилогии, ссылка ведёт на первый мультфильм (1969).
 
@@ -62,3 +62,8 @@
 - `harry-potter-half-blood-prince.jpg`: https://kino.mail.ru/cinema/movies/491499_garri_potter_i_princpolukrovka/ — «Гарри Поттер и Принц-полукровка» (2009); карточка: https://www.kinopoisk.ru/film/89515/
 - `harry-potter-deathly-hallows-1.jpg`: https://kino.mail.ru/cinema/movies/598888_garri_potter_i_dary_smerti_chast_1/ — «Гарри Поттер и Дары Смерти: Часть I» (2010); карточка: https://www.kinopoisk.ru/film/276762/
 - `harry-potter-deathly-hallows-2.jpg`: https://kino.mail.ru/cinema/movies/620930_garri_potter_i_dary_smerti_chast_2/ — «Гарри Поттер и Дары Смерти: Часть II» (2011); карточка: https://www.kinopoisk.ru/film/407636/
+
+## Тачки
+
+- `cars.jpg`: https://kino.mail.ru/cinema/movies/338923_tachki/ — постер «Тачки» (2006), локальная копия 300×450 (JPEG, качество 88); карточка: https://www.kinopoisk.ru/film/61249/
+- `cars-2.jpg`: https://kino.mail.ru/cinema/movies/620547_tachki_2/ — постер «Тачки 2» (2011), локальная копия 300×450 (JPEG, качество 88); карточка: https://www.kinopoisk.ru/film/409013/
