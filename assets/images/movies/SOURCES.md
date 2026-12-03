@@ -24,7 +24,7 @@
 
 ## Ссылки карточек
 
-Все 17 карточек раздела ведут на Кинопоиск; источники постеров выше не изменены.
+Все 25 карточек раздела ведут на Кинопоиск; источники постеров выше не изменены.
 Ссылки сверены с поисковой выдачей Кинопоиска и фильмографиями; для «Трое из Простоквашино» и «Лифт в прошлое» сохранены ссылки пользователя.
 «Винни-Пух» — карточка трилогии, ссылка ведёт на первый мультфильм (1969).
 
@@ -49,3 +49,16 @@
 
 - `cyber-village-2.jpg`: https://cheek-look.ru/51457 — вертикальный постер «Кибердеревня 2» (2025) из галереи Кино-Театр.ру (189999), локальная копия 300×450. Второй сезон выделен в отдельную карточку по выбору пользователя.
 - `cyber-village-2`: https://www.kinopoisk.ru/series/5019944/season-2/ — второй сезон того же сериала, не отдельный фильм.
+
+## Гарри Поттер — восемь фильмов основной серии
+
+Постеры сохранены локально в 300×450 (JPEG, качество 88); ссылки карточек ведут на Кинопоиск.
+
+- `harry-potter-philosophers-stone.jpg`: https://kino.mail.ru/cinema/movies/623425_garri_potter_i_filosofskij_kamen/ — «Гарри Поттер и философский камень» (2001); карточка: https://www.kinopoisk.ru/film/689/
+- `harry-potter-chamber-of-secrets.jpg`: https://tvbesedka.com/anounce/garri_potter_i_tajnaya_komnata_5736 — «Гарри Поттер и Тайная комната» (2002); карточка: https://www.kinopoisk.ru/film/688/
+- `harry-potter-prisoner-of-azkaban.jpg`: https://poster4.me/p/garri-potter-i-uznik-azkabana-5/ — «Гарри Поттер и узник Азкабана» (2004); карточка: https://www.kinopoisk.ru/film/322/
+- `harry-potter-goblet-of-fire.jpg`: https://kino.mail.ru/cinema/movies/623422_garri_potter_i_kubok_ognja/ — «Гарри Поттер и Кубок огня» (2005); карточка: https://www.kinopoisk.ru/film/8408/
+- `harry-potter-order-of-phoenix.jpg`: https://kino.mail.ru/cinema/movies/355524_garri_potter_i_orden_feniksa/ — «Гарри Поттер и Орден Феникса» (2007); карточка: https://www.kinopoisk.ru/film/48356/
+- `harry-potter-half-blood-prince.jpg`: https://kino.mail.ru/cinema/movies/491499_garri_potter_i_princpolukrovka/ — «Гарри Поттер и Принц-полукровка» (2009); карточка: https://www.kinopoisk.ru/film/89515/
+- `harry-potter-deathly-hallows-1.jpg`: https://kino.mail.ru/cinema/movies/598888_garri_potter_i_dary_smerti_chast_1/ — «Гарри Поттер и Дары Смерти: Часть I» (2010); карточка: https://www.kinopoisk.ru/film/276762/
+- `harry-potter-deathly-hallows-2.jpg`: https://kino.mail.ru/cinema/movies/620930_garri_potter_i_dary_smerti_chast_2/ — «Гарри Поттер и Дары Смерти: Часть II» (2011); карточка: https://www.kinopoisk.ru/film/407636/
