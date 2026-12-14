@@ -75,4 +75,4 @@ GitHub Pages → Source: **GitHub Actions**. Workflow: `.github/workflows/pages.
 
 Иконка Яндекс Практикума: https://commons.wikimedia.org/wiki/File:Yandex_Practicum_icon_2026.png (локальная копия 256×256).
 
-Контакт X: https://x.com/bugromka. Рядом с карточкой указано ограничение доступа в РФ по ст. 15.3 закона № 149-ФЗ, решение Генпрокуратуры от 24.02.2022; источники: https://regnum.ru/news/3524809 и https://tass.ru/obschestvo/23068633.
+Контакт X: https://x.com/bugromka. Внутри карточки указано ограничение доступа в РФ по ст. 15.3 закона № 149-ФЗ, решение Генпрокуратуры от 24.02.2022; источники: https://regnum.ru/news/3524809 и https://tass.ru/obschestvo/23068633.
