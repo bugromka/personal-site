@@ -24,7 +24,7 @@ pdfmetrics.registerFontFamily('DejaVu', normal='DejaVu', bold='DejaVu-Bold')
 styles = getSampleStyleSheet()
 styles.add(ParagraphStyle('NameRu', fontName='DejaVu-Bold', fontSize=21, leading=28, textColor=colors.HexColor('#5a4a9e'), spaceAfter=12))
 styles.add(ParagraphStyle('HeadingRu', fontName='DejaVu-Bold', fontSize=13, leading=18, textColor=colors.HexColor('#5a4a9e'), spaceBefore=13, spaceAfter=8))
-styles.add(ParagraphStyle('BodyRu', fontName='DejaVu', fontSize=9, leading=14, alignment=TA_LEFT, spaceAfter=7))
+styles.add(ParagraphStyle('BodyRu', fontName='DejaVu', fontSize=9, leading=14, alignment=TA_LEFT, spaceAfter=6))
 styles.add(ParagraphStyle('SmallRu', parent=styles['BodyRu'], fontSize=8, leading=12, textColor=colors.HexColor('#6b6580')))
 
 def clean(text):
@@ -37,7 +37,11 @@ def extract_cards(filename):
         title = clean(re.search(r'<h3[^>]*>(.*?)</h3>', card, re.S)[1])
         meta = clean(re.search(r'<p class="card__meta">(.*?)</p>', card, re.S)[1])
         desc = re.search(r'<p class="card__desc">(.*?)</p>', card, re.S)
-        result.append((title, meta, clean(desc[1]) if desc else ''))
+        description = clean(desc[1]) if desc else ''
+        course_titles = re.findall(r'<li>\s*<a[^>]*>(.*?)</a>\s*</li>', card, re.S)
+        if course_titles:
+            description += ': ' + '; '.join(clean(course).replace(' ↗', '') for course in course_titles) + '.'
+        result.append((title, meta, description))
     return result
 
 def para(text, style='BodyRu'):
@@ -46,7 +50,7 @@ def para(text, style='BodyRu'):
 def item(title, meta, desc):
     return KeepTogether([
         Paragraph('<b>' + escape(title) + '</b>', styles['BodyRu']),
-        para(meta, 'SmallRu'), para(desc), Spacer(1, 3)
+        para(meta, 'SmallRu'), para(desc), Spacer(1, 1)
     ])
 
 output = ROOT / 'assets/documents/roman-bugaenko-resume.pdf'
