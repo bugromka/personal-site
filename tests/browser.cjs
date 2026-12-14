@@ -5,7 +5,7 @@ const base = (process.env.SITE_URL || "http://127.0.0.1:8000").replace(
   /\/$/,
   "",
 );
-const pages = ["index", "about", "activity", "education", "games", "movies"];
+const pages = ["index", "about", "activity", "education", "games", "movies", "portfolio"];
 
 (async () => {
   const browser = await chromium.launch({
@@ -63,6 +63,22 @@ const pages = ["index", "about", "activity", "education", "games", "movies"];
         }
       }
     }
+    // Category filters work with mouse and keyboard in both themes.
+    await p.goto(`${base}/portfolio.html`);
+    assert.equal(await p.locator(".portfolio-card:visible").count(), 110);
+    for (const theme of ["light", "dark"]) {
+      await p.evaluate((value) => { document.documentElement.dataset.theme = value; }, theme);
+      for (const category of ["diplomas", "thanks", "certificates", "other", "all"]) {
+        const button = p.locator(`[data-filter="${category}"]`);
+        await button.focus();
+        await p.keyboard.press("Enter");
+        const expected = category === "all" ? 110 : await p.locator(`.portfolio-card[data-category="${category}"]`).count();
+        assert.equal(await p.locator(".portfolio-card:visible").count(), expected);
+        assert.equal(await button.getAttribute("aria-pressed"), "true");
+        assert.equal(await p.locator('.portfolio-filters [aria-pressed="true"]').count(), 1);
+        assert((await p.locator(".portfolio-count").textContent()).startsWith(`Карточек: ${expected} ·`));
+      }
+    }
     // Separate context: no init-script writes, so persistence is tested independently.
     const persistent = await browser.newContext();
     const q = await persistent.newPage();
@@ -111,7 +127,12 @@ const pages = ["index", "about", "activity", "education", "games", "movies"];
     const r = await nojs.newPage();
     await r.goto(`${base}/index.html`);
     assert.equal(await r.locator(".theme-toggle").isVisible(), false);
-    assert.equal(await r.locator("nav a").count(), 6);
+    assert.equal(await r.locator("nav a").count(), 7);
+
+    await r.goto(`${base}/portfolio.html`);
+    assert.equal(await r.locator(".portfolio-card:visible").count(), 110);
+    assert.equal(await r.locator(".portfolio-filters").isVisible(), false);
+    assert.equal(await r.locator(".portfolio-card__documents a").count(), 123);
 
     const blocked = await browser.newContext();
     await blocked.addInitScript(() => {
@@ -131,7 +152,7 @@ const pages = ["index", "about", "activity", "education", "games", "movies"];
     );
     assert.equal(errors.length, 0, errors.join("\n"));
     console.log(
-      "PASS: 6 pages × 4 widths × 2 themes, images, navigation, persistence, PDF download, no JS, blocked storage.",
+      "PASS: 7 pages × 4 widths × 2 themes, images, navigation, persistence, PDF download, portfolio filters, no JS, blocked storage.",
     );
   } finally {
     await browser.close();
