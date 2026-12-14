@@ -169,8 +169,24 @@ class SiteTests(unittest.TestCase):
         for cover in doc.select('img', **{'class': 'game__cover'}):
             self.assertTrue(cover['src'].startswith('assets/images/movies/'))
 
+    def test_yandex_practicum_courses(self):
+        self.assertIn('Яндекс Практикум', self.text['education'])
+        self.assertIn('Прохожу бесплатную часть курсов', self.text['education'])
+        self.assertIn('Основы Python-разработки', self.text['education'])
+        self.assertTrue(self.docs['education'].select('a', href='https://practicum.yandex.ru/profile/python-free/'))
+        self.assertIn('Курс о профессиях в IT', self.text['education'])
+        self.assertTrue(self.docs['education'].select('a', href='https://practicum.yandex.ru/profile/career-advisor/'))
+        self.assertIn('Инженер по тестированию', self.text['education'])
+        self.assertTrue(self.docs['education'].select('a', href='https://practicum.yandex.ru/profile/qa-engineer/'))
+        self.assertIn('Как составить резюме', self.text['education'])
+        self.assertTrue(self.docs['education'].select('a', href='https://practicum.yandex.ru/profile/resume/'))
+        self.assertIn('Основы работы с Git', self.text['education'])
+        self.assertTrue(self.docs['education'].select('a', href='https://practicum.yandex.ru/profile/git-basics/'))
+        self.assertIn('Основы математики для цифровых профессий', self.text['education'])
+        self.assertTrue(self.docs['education'].select('a', href='https://practicum.yandex.ru/profile/math-foundations/'))
+
     def test_content_and_pdf(self):
-        self.assertEqual(len(self.docs['education'].select('article', **{'class': 'card'})), 9)
+        self.assertEqual(len(self.docs['education'].select('article', **{'class': 'card'})), 10)
         self.assertIn('ДоброУниверситет', self.text['education'])
         self.assertTrue(self.docs['education'].select('a', href='https://dobro.ru/volunteers/96228201/resume'))
         self.assertTrue(self.docs['education'].select('img', src='assets/images/duolingo.png'))
