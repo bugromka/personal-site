@@ -109,6 +109,16 @@ class SiteTests(unittest.TestCase):
                     'https://n.maps.yandex.ru/#!/users/bugromka2?z=17&ll=49.686728%2C58.593976&l=nk%23sat']:
             self.assertTrue(doc.select('a', href=url), url)
 
+    def test_kursk_rear_in_volunteering(self):
+        text = self.text['activity']
+        title = '<h3 class="card__title">Курский тыл</h3>'
+        self.assertEqual(text.count(title), 1)
+        start = text.index('id="volunteer"')
+        end = text.index('</section>', start)
+        self.assertIn(title, text[start:end])
+        self.assertIn('https://vk.ru/tilkursk', text[start:end])
+        self.assertIn('https://max.ru/channel_tilkursk', text[start:end])
+
     def test_movie_collection(self):
         doc = self.docs['movies']
         self.assertEqual(len(doc.select('img', **{'class': 'game__cover'})), 27)
