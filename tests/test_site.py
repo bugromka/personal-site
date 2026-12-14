@@ -188,6 +188,10 @@ class SiteTests(unittest.TestCase):
     def test_x_contact_and_access_notice(self):
         self.assertTrue(self.docs['index'].select('a', href='https://x.com/bugromka', **{'aria-describedby': 'x-access-notice'}))
         self.assertTrue(self.docs['index'].select('p', id='x-access-notice'))
+        card = self.text['index'].split('<article class="card" id="x-contact">', 1)[1].split('</article>', 1)[0]
+        self.assertIn('id="x-access-notice"', card)
+        self.assertIn('https://regnum.ru/news/3524809', card)
+        self.assertIn('https://tass.ru/obschestvo/23068633', card)
         self.assertIn('Доступ ограничен в РФ', self.text['index'])
         self.assertIn('15.3', self.text['index'])
         self.assertIn('149-ФЗ', self.text['index'])
