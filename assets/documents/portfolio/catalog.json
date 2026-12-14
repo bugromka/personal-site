@@ -1,0 +1,1950 @@
+[
+  {
+    "id": "achievement-001",
+    "title": "V международная олимпиада по математике",
+    "organizer": "BRICSMATH.COM+",
+    "year": "Год не указан",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Сертификат участника V международной олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-001.pdf",
+        "preview": "assets/images/portfolio/document-001.webp",
+        "filename": "BRICSMATH.COM+ — V международная олимпиада по математике (№6-24502475).pdf",
+        "sha256": "72422b9ca07183718b22a80cca158023eb654e3c3e1d77eb4485553a4360b443"
+      }
+    ]
+  },
+  {
+    "id": "achievement-024",
+    "title": "Всероссийская неделя субботников «Мы за чистоту»",
+    "organizer": "Добро.рф",
+    "year": "Год не указан",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-024.png",
+        "preview": "assets/images/portfolio/document-024.webp",
+        "filename": "Добро.рф — Всероссийская неделя субботников «Мы за чистоту» (№7904083).png",
+        "sha256": "dfe582953ffe53577ee5508ac5357f91e8b56e0f4fa4285481e0527e7a34ccb6"
+      }
+    ]
+  },
+  {
+    "id": "achievement-044",
+    "title": "Кибербезопасность и искусственный интеллект (PV3B30H1)",
+    "organizer": "Урок Цифры",
+    "year": "Год не указан",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Сертификат участия в образовательном уроке.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-044.pdf",
+        "preview": "assets/images/portfolio/document-044.webp",
+        "filename": "Урок Цифры — Кибербезопасность и искусственный интеллект (PV3B30H1).pdf",
+        "sha256": "6db8c8fa530b28dd159fa0cb7eadd03d7d28e4db58c1e471982d98a0c7d3e06b"
+      }
+    ]
+  },
+  {
+    "id": "achievement-045",
+    "title": "Код города, технологии в движении (U24URSK0)",
+    "organizer": "Урок Цифры",
+    "year": "Год не указан",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Сертификат участия в образовательном уроке.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-045.pdf",
+        "preview": "assets/images/portfolio/document-045.webp",
+        "filename": "Урок Цифры — Код города, технологии в движении (U24URSK0).pdf",
+        "sha256": "8fa42ab34e8829ab69445ec2467444f74716447f735a3d661e54d77e0e2e364a"
+      }
+    ]
+  },
+  {
+    "id": "achievement-046",
+    "title": "Технологии современного программирования (1JBL006G)",
+    "organizer": "Урок Цифры",
+    "year": "Год не указан",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Сертификат участия в образовательном уроке.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-046.pdf",
+        "preview": "assets/images/portfolio/document-046.webp",
+        "filename": "Урок Цифры — Технологии современного программирования (1JBL006G).pdf",
+        "sha256": "779f3cdc438b65fa1725483a8569ee0f72d9de2f0c1cfae908abc26fcc4b451e"
+      }
+    ]
+  },
+  {
+    "id": "achievement-047",
+    "title": "Что прячется в смартфоне (WU2548LU)",
+    "organizer": "Урок Цифры",
+    "year": "Год не указан",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Сертификат участия в образовательном уроке.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-047.pdf",
+        "preview": "assets/images/portfolio/document-047.webp",
+        "filename": "Урок Цифры — Что прячется в смартфоне (WU2548LU).pdf",
+        "sha256": "fc46d3158f07174c709a235c0192a66f2c4c7835509e9bfe7c7f89ac5b88e5c7"
+      }
+    ]
+  },
+  {
+    "id": "achievement-048",
+    "title": "Экскурсия в квантовые лаборатории (IG1PNNMV)",
+    "organizer": "Урок Цифры",
+    "year": "Год не указан",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Сертификат участия в образовательном уроке.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-048.pdf",
+        "preview": "assets/images/portfolio/document-048.webp",
+        "filename": "Урок Цифры — Экскурсия в квантовые лаборатории (IG1PNNMV).pdf",
+        "sha256": "6080a0a635f303deaafc2914f44ac15f951e74adc809b5362dec619d17f21d7e"
+      }
+    ]
+  },
+  {
+    "id": "achievement-067",
+    "title": "Марафон «Весеннее пробуждение», лучший результат",
+    "organizer": "Учи.ру",
+    "year": "2020",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Лучший результат в классе.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-067.pdf",
+        "preview": "assets/images/portfolio/document-067.webp",
+        "filename": "Учи.ру — Марафон «Весеннее пробуждение», лучший результат (апрель 2020).pdf",
+        "sha256": "2f4d0ed4a8e30944b12c2324f3ff67c66ff30d8aa791e3e2df52e18ec2df83d1"
+      }
+    ]
+  },
+  {
+    "id": "achievement-070",
+    "title": "Марафон «Мистические Бермуды»",
+    "organizer": "Учи.ру",
+    "year": "2021",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "За достижение цели в образовательном марафоне.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-070.pdf",
+        "preview": "assets/images/portfolio/document-070.webp",
+        "filename": "Учи.ру — Марафон «Мистические Бермуды» (март 2021).pdf",
+        "sha256": "1745947bc31d16e5d3e6cb1bcba0e8d439a9fb2a98f3a44f8f13179039b4b7a2"
+      }
+    ]
+  },
+  {
+    "id": "achievement-071",
+    "title": "Марафон «Мистические Бермуды», 2 место 5В по школе",
+    "organizer": "Учи.ру",
+    "year": "2021",
+    "category": "diplomas",
+    "scope": "Коллективное достижение",
+    "description": "Командная награда класса 5 «В»: 2-е место в школе.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-071.pdf",
+        "preview": "assets/images/portfolio/document-071.webp",
+        "filename": "Учи.ру — Марафон «Мистические Бермуды», 2 место 5В по школе (март 2021).pdf",
+        "sha256": "8d885537cef6b47759448a9806f5aae9f03da19a8d0b8d695adf9026de8977d2"
+      }
+    ]
+  },
+  {
+    "id": "achievement-073",
+    "title": "Марафон «Навстречу космосу»",
+    "organizer": "Учи.ру",
+    "year": "2021",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Грамота за достижение цели в образовательном марафоне.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-073.pdf",
+        "preview": "assets/images/portfolio/document-073.webp",
+        "filename": "Учи.ру — Марафон «Навстречу космосу» (апрель 2021).pdf",
+        "sha256": "39bab731e18597e37a21b0679df0e4c92312059d74a8c69c712a4ad67198d8da"
+      }
+    ]
+  },
+  {
+    "id": "achievement-076",
+    "title": "Марафон «Поход за знаниями», 2 место 5В по школе",
+    "organizer": "Учи.ру",
+    "year": "2021",
+    "category": "diplomas",
+    "scope": "Коллективное достижение",
+    "description": "Командная награда класса 5 «В»: 2-е место в школе.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-076.pdf",
+        "preview": "assets/images/portfolio/document-076.webp",
+        "filename": "Учи.ру — Марафон «Поход за знаниями», 2 место 5В по школе (май 2021).pdf",
+        "sha256": "7dfbe1ff7c0f56f7ee5d7c26e7ed34bb2879e29b0cf22bd6fca9873eced04ee9"
+      }
+    ]
+  },
+  {
+    "id": "achievement-080",
+    "title": "Марафон «Цветущие Гавайи»",
+    "organizer": "Учи.ру",
+    "year": "2021",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "За достижение цели в образовательном марафоне.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-080.pdf",
+        "preview": "assets/images/portfolio/document-080.webp",
+        "filename": "Учи.ру — Марафон «Цветущие Гавайи» (март 2021).pdf",
+        "sha256": "63a6754faab3c7f1563fe94721079b82e7b9bc83642b7256fac9753e7fb1cc42"
+      }
+    ]
+  },
+  {
+    "id": "achievement-081",
+    "title": "Марафон «Цветущие Гавайи», 2 место 5В по школе",
+    "organizer": "Учи.ру",
+    "year": "2021",
+    "category": "diplomas",
+    "scope": "Коллективное достижение",
+    "description": "Командная награда класса 5 «В»: 2-е место в школе.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-081.pdf",
+        "preview": "assets/images/portfolio/document-081.webp",
+        "filename": "Учи.ру — Марафон «Цветущие Гавайи», 2 место 5В по школе (март 2021).pdf",
+        "sha256": "a8f38d8ac385aa7df5a816d0fafe8fa51d69e7a56775e9920f207e83e8ab2045"
+      }
+    ]
+  },
+  {
+    "id": "achievement-082",
+    "title": "Марафон «Эра роботов»",
+    "organizer": "Учи.ру",
+    "year": "2021",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Грамота за достижение цели в образовательном марафоне.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-082.pdf",
+        "preview": "assets/images/portfolio/document-082.webp",
+        "filename": "Учи.ру — Марафон «Эра роботов» (декабрь 2021).pdf",
+        "sha256": "e834210bbf1a425b35254f3e5d971bb9e7e4f8cd0d8818a99c8a3e2d3acc70c2"
+      }
+    ]
+  },
+  {
+    "id": "achievement-002",
+    "title": "Международная олимпиада по математике",
+    "organizer": "BRICSMATH.COM+",
+    "year": "2021",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Результат: 70 из 80 баллов.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-002.pdf",
+        "preview": "assets/images/portfolio/document-002.webp",
+        "filename": "BRICSMATH.COM+ — Международная олимпиада по математике (№2105-1-5-24502475).pdf",
+        "sha256": "5a14eee382692614f4ff3bad5e12eea36b916e5a773902614a0594df365af2b4"
+      }
+    ]
+  },
+  {
+    "id": "achievement-087",
+    "title": "Олимпиада «Безопасные дороги»",
+    "organizer": "Учи.ру",
+    "year": "2021",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Грамота по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-087.pdf",
+        "preview": "assets/images/portfolio/document-087.webp",
+        "filename": "Учи.ру — Олимпиада «Безопасные дороги» (№6-24502475).pdf",
+        "sha256": "a816cd26b8aaa2daae3442c5a9c1820d35b79c7928529c6cd10d7e39b54ae93b"
+      }
+    ]
+  },
+  {
+    "id": "achievement-103",
+    "title": "Олимпиада по экологии",
+    "organizer": "Учи.ру",
+    "year": "2021",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-103.pdf",
+        "preview": "assets/images/portfolio/document-103.webp",
+        "filename": "Учи.ру — Олимпиада по экологии (№2109-6-24502475).pdf",
+        "sha256": "041a5d597c8cc511d6abb3a136973f35d98945779d3cbd702a7808335de983c0"
+      }
+    ]
+  },
+  {
+    "id": "achievement-108",
+    "title": "Юный предприниматель и финансовая грамотность",
+    "organizer": "Учи.ру",
+    "year": "2021",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-108.pdf",
+        "preview": "assets/images/portfolio/document-108.webp",
+        "filename": "Учи.ру — Юный предприниматель и финансовая грамотность (№2104-1-5-24502475).pdf",
+        "sha256": "ce1952450f206a45df1d12f85418036606f1d320a663b3dab942b1b189211f21"
+      }
+    ]
+  },
+  {
+    "id": "achievement-042",
+    "title": "XVI конкурс «Творческий прорыв», Студия Арт",
+    "organizer": "Сотворение",
+    "year": "2022",
+    "category": "diplomas",
+    "scope": "Коллективное достижение",
+    "description": "Коллективная награда «Студии Арт»: 2-е место, работа «Храбрая мама», номинация «Фильмы, мультфильмы, кино».",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-042.jpg",
+        "preview": "assets/images/portfolio/document-042.webp",
+        "filename": "Сотворение — XVI конкурс «Творческий прорыв», Студия Арт (№ST 620-184874).jpg",
+        "sha256": "6f52d07d8f18003f38efacdf6f1511bb1a7279f1abc9bf41e164ed11640dfb73"
+      }
+    ]
+  },
+  {
+    "id": "achievement-037",
+    "title": "Всероссийский конкурс «Родина», Студия Арт (1 место, №14143)",
+    "organizer": "Родина",
+    "year": "2022",
+    "category": "diplomas",
+    "scope": "Коллективное достижение",
+    "description": "Коллективная награда «Студии Арт»: 1-е место, работа «Страна, где я», номинация «Россия — родина моя!».",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-037.jpg",
+        "preview": "assets/images/portfolio/document-037.webp",
+        "filename": "Родина — Всероссийский конкурс «Родина», Студия Арт (1 место, №14143).jpg",
+        "sha256": "18e1fa17ec4f53e488dff595c2f470500facd0d2c038191f363d1d567209f84a"
+      }
+    ]
+  },
+  {
+    "id": "achievement-084",
+    "title": "Олимпиада «Безопасные дороги»",
+    "organizer": "Учи.ру",
+    "year": "2022",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-084.pdf",
+        "preview": "assets/images/portfolio/document-084.webp",
+        "filename": "Учи.ру — Олимпиада «Безопасные дороги» (№2211-7-7-24502475).pdf",
+        "sha256": "c5959199c1b622c89397f2bcaefddc8a78500a0ee3d8bfbeae062e22b6c63391"
+      }
+    ]
+  },
+  {
+    "id": "achievement-088",
+    "title": "Олимпиада «Безопасный интернет»",
+    "organizer": "Учи.ру",
+    "year": "2022",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-088.pdf",
+        "preview": "assets/images/portfolio/document-088.webp",
+        "filename": "Учи.ру — Олимпиада «Безопасный интернет» (№2211-8-7-24502475).pdf",
+        "sha256": "c02fc29f9d7f63f1c1e794cae492b16f1569d8d5895b63a2c86b76eb37ad1a5a"
+      }
+    ]
+  },
+  {
+    "id": "achievement-097",
+    "title": "Олимпиада по математике",
+    "organizer": "Учи.ру",
+    "year": "2022",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-097.pdf",
+        "preview": "assets/images/portfolio/document-097.webp",
+        "filename": "Учи.ру — Олимпиада по математике (№2210-6-7-24502475).pdf",
+        "sha256": "3a99c0229424264de84d507e1d9a04d225fb8dced9054e05faa8b4d27f52d3a0"
+      }
+    ]
+  },
+  {
+    "id": "achievement-104",
+    "title": "Финансовая грамотность и предпринимательство",
+    "organizer": "Учи.ру",
+    "year": "2022",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-104.pdf",
+        "preview": "assets/images/portfolio/document-104.webp",
+        "filename": "Учи.ру — Финансовая грамотность и предпринимательство (№2203-1-6-24502475).pdf",
+        "sha256": "c54240b1311de39e5c39109460b36503835748d6a5c8695a82ba742b17ef44b9"
+      }
+    ]
+  },
+  {
+    "id": "achievement-122",
+    "title": "Фотоконкурс «Остановись, мгновенье», «Красота спасёт мир» (дипломант 3 степени, 2022)",
+    "organizer": "МБУ ДО «Центр детского творчества», Курск",
+    "year": "2022",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Дипломант III степени. Номинация «Красота спасёт мир».",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-122.jpg",
+        "preview": "assets/images/portfolio/document-122.webp",
+        "filename": "ЦДТ Курск — Фотоконкурс «Остановись, мгновенье», «Красота спасёт мир» (дипломант 3 степени, 2022).jpg",
+        "sha256": "bb19435a5eddb6d9ecc18d59e9ff8f98db42313e933d0c51b01d13efc99b9695"
+      }
+    ]
+  },
+  {
+    "id": "achievement-027",
+    "title": "Web-программирование: с нуля до первых проектов",
+    "organizer": "ФГАОУ ВО «НИ ТГУ» · «Код будущего»",
+    "year": "2023–2024",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Успешно освоена программа, 144 академических часа. Итоговый сертификат и четыре модуля по 36 часов.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-027.pdf",
+        "preview": "assets/images/portfolio/document-027.webp",
+        "filename": "Код будущего (ТГУ) — Web-программирование с нуля до первых проектов (№014-II-01307).pdf",
+        "sha256": "5ebc6ee39b07ae5b4e48d7116a4fcc68387791f280892781cc527b729c776851"
+      },
+      {
+        "path": "assets/documents/portfolio/document-028.pdf",
+        "preview": "assets/images/portfolio/document-028.webp",
+        "filename": "Код будущего (ТГУ) — Модуль 1. Введение в вёрстку, HTML и CSS (№1368619-7532-М1).pdf",
+        "sha256": "a7abc1688685f4e7d5f6c1c7413fef3b0c6e32a61318176b9ccfcf8472377716"
+      },
+      {
+        "path": "assets/documents/portfolio/document-029.pdf",
+        "preview": "assets/images/portfolio/document-029.webp",
+        "filename": "Код будущего (ТГУ) — Модуль 2. Вёрстка веб-страниц (№1368619-7532-М2).pdf",
+        "sha256": "b1e169bf6a1b4f98ba7b4374a0e5280beff8d374a9053e538819ca4b76d77c17"
+      },
+      {
+        "path": "assets/documents/portfolio/document-030.pdf",
+        "preview": "assets/images/portfolio/document-030.webp",
+        "filename": "Код будущего (ТГУ) — Модуль 3. JavaScript (№1368619-7532-М3).pdf",
+        "sha256": "0e980bd9aaa658161de8cfc6270d98e4816015e49d3a8828c76059035f552f0d"
+      },
+      {
+        "path": "assets/documents/portfolio/document-031.pdf",
+        "preview": "assets/images/portfolio/document-031.webp",
+        "filename": "Код будущего (ТГУ) — Модуль 4. Работа над комплексным проектом (№1368619-7532-М4).pdf",
+        "sha256": "e251cff1b45ba183e11a9f0764abdfa412ebb17e0d58bfbc54f1f3b371ad3770"
+      }
+    ]
+  },
+  {
+    "id": "achievement-114",
+    "title": "В гостях у сказки, «Письмо в Хогвардс» (1 место, 2023)",
+    "organizer": "МБУ ДО «Центр детского творчества», Курск",
+    "year": "2023",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "1-е место. Работа «Письмо в Хогвардс», номинация «Компьютерная графика».",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-114.jpg",
+        "preview": "assets/images/portfolio/document-114.webp",
+        "filename": "ЦДТ Курск — В гостях у сказки, «Письмо в Хогвардс» (1 место, 2023).jpg",
+        "sha256": "d1f9f9140ab45dbfb9daf6eb0334bc5a28e80d76336a6e4033a71081f6f3e4c7"
+      }
+    ]
+  },
+  {
+    "id": "achievement-063",
+    "title": "Викторина «Открываем Екатеринбург»",
+    "organizer": "Учи.ру",
+    "year": "2023",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-063.pdf",
+        "preview": "assets/images/portfolio/document-063.webp",
+        "filename": "Учи.ру — Викторина «Открываем Екатеринбург» (№2311-14-8-24502475).pdf",
+        "sha256": "382b27dd628fc12c4837c4e608bb9e4db11ba62338e9dcefaa11c27b595414a3"
+      }
+    ]
+  },
+  {
+    "id": "achievement-064",
+    "title": "Викторина «Открываем Курскую область»",
+    "organizer": "Учи.ру",
+    "year": "2023",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-064.pdf",
+        "preview": "assets/images/portfolio/document-064.webp",
+        "filename": "Учи.ру — Викторина «Открываем Курскую область» (№2308-9-8-24502475).pdf",
+        "sha256": "7bb6d9bd2ea25a137e4fe5c6a7847ac5f5f84d47625317c56afb7ac686074dee"
+      }
+    ]
+  },
+  {
+    "id": "achievement-041",
+    "title": "Журнал «Светлячок», ЦДТ Курск",
+    "organizer": "Свежая строка",
+    "year": "2023",
+    "category": "diplomas",
+    "scope": "Коллективное достижение",
+    "description": "Коллективный диплом журнала «Светлячок» за внимание к актуальным проблемам подростковой жизни. Номинация «Журналы». Роман Бугаенко указан среди участников.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-041.jpg",
+        "preview": "assets/images/portfolio/document-041.webp",
+        "filename": "Свежая строка — Журнал «Светлячок», ЦДТ Курск (декабрь 2023).jpg",
+        "sha256": "720a8c3cee14bce7ba9268737f0a5a42973d4c977abe58a32332fa19bb5f43f2"
+      }
+    ]
+  },
+  {
+    "id": "achievement-010",
+    "title": "Журнал «Светлячок», ЦДТ Курск (II степень, 2023)",
+    "organizer": "Волга-ЮНПРЕСС",
+    "year": "2023",
+    "category": "diplomas",
+    "scope": "Коллективное достижение",
+    "description": "Коллективная награда журнала «Светлячок» за журналистский профессионализм. Диплом II степени.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-010.jpg",
+        "preview": "assets/images/portfolio/document-010.webp",
+        "filename": "Волга-ЮНПРЕСС — Журнал «Светлячок», ЦДТ Курск (II степень, 2023).jpg",
+        "sha256": "25c60ad62cc9ff922d3a05f233c003c69485c8d0b8fcef4f9dc9390707bf6ebc"
+      }
+    ]
+  },
+  {
+    "id": "achievement-065",
+    "title": "Конкурс «Современная школа России» (2023)",
+    "organizer": "Учи.ру",
+    "year": "2023",
+    "category": "certificates",
+    "scope": "Коллективное достижение",
+    "description": "Сертификат за вклад в 3-е место школы в региональном рейтинге. Не личное призовое место.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-065.pdf",
+        "preview": "assets/images/portfolio/document-065.webp",
+        "filename": "Учи.ру — Конкурс «Современная школа России» (2023).pdf",
+        "sha256": "96d00b364b42d801597cffe559c641482d78dbe01774d4d1f263e7c348ab8385"
+      }
+    ]
+  },
+  {
+    "id": "achievement-077",
+    "title": "Марафон «Поход за знаниями», лучший результат",
+    "organizer": "Учи.ру",
+    "year": "2023",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Лучший результат в классе.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-077.pdf",
+        "preview": "assets/images/portfolio/document-077.webp",
+        "filename": "Учи.ру — Марафон «Поход за знаниями», лучший результат (май 2023).pdf",
+        "sha256": "d936f5e1a7d6e337fbaa90d9989e9acccf9fc22e9b4e4227efb0583cb86b492c"
+      }
+    ]
+  },
+  {
+    "id": "achievement-085",
+    "title": "Олимпиада «Безопасные дороги»",
+    "organizer": "Учи.ру",
+    "year": "2023",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-085.pdf",
+        "preview": "assets/images/portfolio/document-085.webp",
+        "filename": "Учи.ру — Олимпиада «Безопасные дороги» (№2309-11-8-24502475).pdf",
+        "sha256": "fbacd136789ea6eb1c8a8f73b1e543d423568b66864fe3006b01e512e181b44e"
+      }
+    ]
+  },
+  {
+    "id": "achievement-089",
+    "title": "Олимпиада «Безопасный интернет»",
+    "organizer": "Учи.ру",
+    "year": "2023",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-089.pdf",
+        "preview": "assets/images/portfolio/document-089.webp",
+        "filename": "Учи.ру — Олимпиада «Безопасный интернет» (№2311-15-8-24502475).pdf",
+        "sha256": "8f83e99a0d65a1706312de84ddba653ddf5f80b0189f027ab4736b052c175f56"
+      }
+    ]
+  },
+  {
+    "id": "achievement-091",
+    "title": "Олимпиада «Культура вокруг нас»",
+    "organizer": "Учи.ру",
+    "year": "2023",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Грамота по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-091.pdf",
+        "preview": "assets/images/portfolio/document-091.webp",
+        "filename": "Учи.ру — Олимпиада «Культура вокруг нас» (№2311-13-8-24502475).pdf",
+        "sha256": "cb5d49e1558f0b18ec22e25e6e390b3ccb06fcdda25f376120559384635de591"
+      }
+    ]
+  },
+  {
+    "id": "achievement-093",
+    "title": "Олимпиада «Наука вокруг нас»",
+    "organizer": "Учи.ру",
+    "year": "2023",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-093.pdf",
+        "preview": "assets/images/portfolio/document-093.webp",
+        "filename": "Учи.ру — Олимпиада «Наука вокруг нас» (№2310-12-8-24502475).pdf",
+        "sha256": "3b15015e354be67a30db525c3d327d3b4b7b3f804e2ad21b2f504b521386855e"
+      }
+    ]
+  },
+  {
+    "id": "achievement-102",
+    "title": "Олимпиада по русскому языку",
+    "organizer": "Учи.ру",
+    "year": "2023",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-102.pdf",
+        "preview": "assets/images/portfolio/document-102.webp",
+        "filename": "Учи.ру — Олимпиада по русскому языку (№2301-1-7-24502475).pdf",
+        "sha256": "82e002b41b47146041c095c4ee914ae6bb43db18b06af1ba10d7f34433139c9e"
+      }
+    ]
+  },
+  {
+    "id": "achievement-123",
+    "title": "Уровень «Высокий», 9 из 10",
+    "organizer": "Цифровой Диктант 2023",
+    "year": "2023",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Высокий уровень цифровой грамотности. Результат: 9 из 10.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-123.pdf",
+        "preview": "assets/images/portfolio/document-123.webp",
+        "filename": "Цифровой Диктант 2023 — Уровень «Высокий», 9 из 10.pdf",
+        "sha256": "2c1a24491e5e5810fb12fe4db30e378efff536ed1e68acb0e033642a9de0e748"
+      }
+    ]
+  },
+  {
+    "id": "achievement-105",
+    "title": "Финансовая грамотность и предпринимательство",
+    "organizer": "Учи.ру",
+    "year": "2023",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-105.pdf",
+        "preview": "assets/images/portfolio/document-105.webp",
+        "filename": "Учи.ру — Финансовая грамотность и предпринимательство (№2303-3-7-24502475).pdf",
+        "sha256": "0ee90427cfa9a56b9a719099ed54ec569f814ae3381ca6ae889d6ae3a8a8174a"
+      }
+    ]
+  },
+  {
+    "id": "achievement-011",
+    "title": "Экология — призёр школьного этапа",
+    "organizer": "ВсОШ · школа №59, Курск",
+    "year": "2023",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Призёр школьного этапа по экологии, 8 «В» класс. Результат: 27 из 30 баллов.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-011.pdf",
+        "preview": "assets/images/portfolio/document-011.webp",
+        "filename": "ВсОШ (Сириус) — Диплом призёра школьного этапа по экологии, 8В класс (2023-2024).pdf",
+        "sha256": "9cdffc0c11363a95c7bde05133db32358f24bdb13c3d88215d31299526ce8207"
+      },
+      {
+        "path": "assets/documents/portfolio/document-014.png",
+        "preview": "assets/images/portfolio/document-014.webp",
+        "filename": "ВсОШ (Сириус) — Школьный этап по экологии, призёр 27 из 30 (2023-11-21).png",
+        "sha256": "8ebe8ed2bd071f1a76b6cca6c291937c5c46fd399a9fee91f671fcff35e219de"
+      }
+    ]
+  },
+  {
+    "id": "achievement-109",
+    "title": "XV Открытый МЕДИАбатл «Яблоко — от яблони!» (29.02.2024)",
+    "organizer": "МБУ ДО «Центр детского творчества», Курск",
+    "year": "2024",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Участие в образовательной программе и мастер-классах по массмедиа. 29.02.2024.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-109.jpg",
+        "preview": "assets/images/portfolio/document-109.webp",
+        "filename": "ЦДТ Курск — XV Открытый МЕДИАбатл «Яблоко — от яблони!» (29.02.2024).jpg",
+        "sha256": "d8f3f57f6a4ae1c4107c934423ae223361034e2de3ec26b01a205c7db418a882"
+      }
+    ]
+  },
+  {
+    "id": "achievement-110",
+    "title": "XVI Открытый МЕДИАбатл «Когда говорит музыка» (III степень, 2024)",
+    "organizer": "МБУ ДО «Центр детского творчества», Курск",
+    "year": "2024",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом III степени. Интернет-публикация, школьная лига. 28.12.2024.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-110.webp",
+        "preview": "assets/images/portfolio/document-110.webp",
+        "filename": "ЦДТ Курск — XVI Открытый МЕДИАбатл «Когда говорит музыка» (III степень, 2024).webp",
+        "sha256": "7853b14151cef481fa56cd0ae164532c91af3f8c0968d0c2f990d82eb44ea161"
+      }
+    ]
+  },
+  {
+    "id": "achievement-049",
+    "title": "Академия функциональной грамотности — 2024",
+    "organizer": "Учи.ру",
+    "year": "2024",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Сертификаты этапов и итоговых испытаний программы.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-049.pdf",
+        "preview": "assets/images/portfolio/document-049.webp",
+        "filename": "Учи.ру — Академия функциональной грамотности, 1-й этап (февраль 2024).pdf",
+        "sha256": "10af8748d2425a318119c6600867119cbb54c3037217e2a64b6e65974d660c73"
+      },
+      {
+        "path": "assets/documents/portfolio/document-051.pdf",
+        "preview": "assets/images/portfolio/document-051.webp",
+        "filename": "Учи.ру — Академия функциональной грамотности, 2-й этап (март 2024).pdf",
+        "sha256": "731179c45a65b9e80098ddc22c2bc8d72c83ff4b5c962d395be8029d225e5d0c"
+      },
+      {
+        "path": "assets/documents/portfolio/document-054.pdf",
+        "preview": "assets/images/portfolio/document-054.webp",
+        "filename": "Учи.ру — Академия функциональной грамотности, 3-й этап (март 2024).pdf",
+        "sha256": "115158f3dac5f77a66e0e908cf88076a1d2cc66c3ace4a5d9c3802935ed66a9f"
+      },
+      {
+        "path": "assets/documents/portfolio/document-057.pdf",
+        "preview": "assets/images/portfolio/document-057.webp",
+        "filename": "Учи.ру — Академия функциональной грамотности, финальные испытания (апрель 2024).pdf",
+        "sha256": "cd292b25809edab780522475ec52f085d468deff532bee9100dc2591e5dd3111"
+      }
+    ]
+  },
+  {
+    "id": "achievement-060",
+    "title": "Ближе к дальнему, I тур",
+    "organizer": "Учи.ру",
+    "year": "2024",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-060.pdf",
+        "preview": "assets/images/portfolio/document-060.webp",
+        "filename": "Учи.ру — Ближе к дальнему, I тур (№2312-16-8-24502475).pdf",
+        "sha256": "8b30b96952a9a347e2ddcef388bf9fdb5db043fcddf1ce6329a758591ca1fa81"
+      }
+    ]
+  },
+  {
+    "id": "achievement-112",
+    "title": "В гостях у сказки, «Выпал снег» (1 место, 2024)",
+    "organizer": "МБУ ДО «Центр детского творчества», Курск",
+    "year": "2024",
+    "category": "diplomas",
+    "scope": "В соавторстве",
+    "description": "1-е место в соавторстве с Алёной Бугаенко. Работа «Выпал снег», номинация «Анимация».",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-112.jpg",
+        "preview": "assets/images/portfolio/document-112.webp",
+        "filename": "ЦДТ Курск — В гостях у сказки, «Выпал снег» (1 место, 2024).jpg",
+        "sha256": "188c5fd73423cd7d0953ccc364d6c7abb79954f10d1659e340fda46332fcc278"
+      }
+    ]
+  },
+  {
+    "id": "achievement-008",
+    "title": "Грамота Почетного Гражданина Профиграда (05.08.2024)",
+    "organizer": "Билет в будущее",
+    "year": "2024",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Грамота по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-008.pdf",
+        "preview": "assets/images/portfolio/document-008.webp",
+        "filename": "Билет в будущее — Грамота Почетного Гражданина Профиграда (05.08.2024).pdf",
+        "sha256": "49c1b05e04dc1b5bac22adc7e0d0a98b62980c43b213990426b1797723d2604d"
+      }
+    ]
+  },
+  {
+    "id": "achievement-115",
+    "title": "Грамота за творческие достижения, Медиашкола «ДЮйМ»",
+    "organizer": "МБУ ДО «Центр детского творчества», Курск",
+    "year": "2024",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-115.pdf",
+        "preview": "assets/images/portfolio/document-115.webp",
+        "filename": "ЦДТ Курск — Грамота за творческие достижения, Медиашкола «ДЮйМ» (май 2024).pdf",
+        "sha256": "1568cc67eb71d7323768cf7c02e9c182c43f86ec2dc4b71b9ff8ac42c075950b"
+      }
+    ]
+  },
+  {
+    "id": "achievement-116",
+    "title": "Грамота за творческие достижения, Студия «АРТ»",
+    "organizer": "МБУ ДО «Центр детского творчества», Курск",
+    "year": "2024",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-116.pdf",
+        "preview": "assets/images/portfolio/document-116.webp",
+        "filename": "ЦДТ Курск — Грамота за творческие достижения, Студия «АРТ» (май 2024).pdf",
+        "sha256": "3bff50bfd9be5003f941033df587364323778e2a3284d8622c6f37a4a81eefd2"
+      }
+    ]
+  },
+  {
+    "id": "achievement-118",
+    "title": "Конкурс медиаработ «Дело-то семейное!», Интернет-публикация (III степень, февраль 2024)",
+    "organizer": "МБУ ДО «Центр детского творчества», Курск",
+    "year": "2024",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-118.jpg",
+        "preview": "assets/images/portfolio/document-118.webp",
+        "filename": "ЦДТ Курск — Конкурс медиаработ «Дело-то семейное!», Интернет-публикация (III степень, февраль 2024).jpg",
+        "sha256": "a16c1d7bdd76b1917b441be8210d55a3137a199416c25dd518ef2dbd031c5fb6"
+      }
+    ]
+  },
+  {
+    "id": "achievement-068",
+    "title": "Марафон «Волшебная осень»",
+    "organizer": "Учи.ру",
+    "year": "2024",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Грамота за достижение цели в образовательном марафоне.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-068.pdf",
+        "preview": "assets/images/portfolio/document-068.webp",
+        "filename": "Учи.ру — Марафон «Волшебная осень» (ноябрь 2024).pdf",
+        "sha256": "33c7117841d2fbe6eedfd5d3080e481ee3876743fbd123bc7e415d899bf65b8d"
+      }
+    ]
+  },
+  {
+    "id": "achievement-074",
+    "title": "Марафон «Остров сокровищ»",
+    "organizer": "Учи.ру",
+    "year": "2024",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "За достижение цели в образовательном марафоне.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-074.pdf",
+        "preview": "assets/images/portfolio/document-074.webp",
+        "filename": "Учи.ру — Марафон «Остров сокровищ» (февраль 2024).pdf",
+        "sha256": "592dee243bf3d68cb3303c0ec1ef8507d0af15a747e30a15a426ae1c61af0897"
+      }
+    ]
+  },
+  {
+    "id": "achievement-083",
+    "title": "Марафон интерактивных заданий",
+    "organizer": "Учи.ру",
+    "year": "2024",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Грамота за достижение цели в образовательном марафоне.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-083.pdf",
+        "preview": "assets/images/portfolio/document-083.webp",
+        "filename": "Учи.ру — Марафон интерактивных заданий (апрель 2024).pdf",
+        "sha256": "c74c8fe21880261950168cdc6b9a2407417969bf2fa9c0fd30c1de4ce9b3cecb"
+      }
+    ]
+  },
+  {
+    "id": "achievement-086",
+    "title": "Олимпиада «Безопасные дороги»",
+    "organizer": "Учи.ру",
+    "year": "2024",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-086.pdf",
+        "preview": "assets/images/portfolio/document-086.webp",
+        "filename": "Учи.ру — Олимпиада «Безопасные дороги» (№2409-12-9-24502475).pdf",
+        "sha256": "ca8b213203fc85957f08f40e9a92dfc43fb41cc7377f49c3443319972ac460a5"
+      }
+    ]
+  },
+  {
+    "id": "achievement-090",
+    "title": "Олимпиада «Безопасный интернет»",
+    "organizer": "Учи.ру",
+    "year": "2024",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-090.pdf",
+        "preview": "assets/images/portfolio/document-090.webp",
+        "filename": "Учи.ру — Олимпиада «Безопасный интернет» (№2411-15-9-24502475).pdf",
+        "sha256": "f622cc2ef7d717177af72276113af0118f1560bcc1878dc8224b934f7c0ff9a6"
+      }
+    ]
+  },
+  {
+    "id": "achievement-092",
+    "title": "Олимпиада «Культура вокруг нас»",
+    "organizer": "Учи.ру",
+    "year": "2024",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-092.pdf",
+        "preview": "assets/images/portfolio/document-092.webp",
+        "filename": "Учи.ру — Олимпиада «Культура вокруг нас» (№2411-13-9-24502475).pdf",
+        "sha256": "59e50d32607bd80a64c60141a8b86add803d668f5a25bd1b6dbc6a30de6e3b65"
+      }
+    ]
+  },
+  {
+    "id": "achievement-098",
+    "title": "Олимпиада по математике, I тур",
+    "organizer": "Учи.ру",
+    "year": "2024",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-098.pdf",
+        "preview": "assets/images/portfolio/document-098.webp",
+        "filename": "Учи.ру — Олимпиада по математике, I тур (№2401-1-8-24502475).pdf",
+        "sha256": "52f5525bdbb6ffcc382dcc71de361a5216c077f5b6d0b132d0b815787227cb9c"
+      }
+    ]
+  },
+  {
+    "id": "achievement-100",
+    "title": "Олимпиада по окружающему миру и экологии",
+    "organizer": "Учи.ру",
+    "year": "2024",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-100.pdf",
+        "preview": "assets/images/portfolio/document-100.webp",
+        "filename": "Учи.ру — Олимпиада по окружающему миру и экологии (№2402-2-8-24502475).pdf",
+        "sha256": "5a695b195d23cc468c005b8428a01b6d1a688799e17f77a5cf0bebd91fef7003"
+      }
+    ]
+  },
+  {
+    "id": "achievement-016",
+    "title": "Онлайн-курс для организаторов волонтерской деятельности",
+    "organizer": "Добро.Университет",
+    "year": "2024",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Сертификат об успешном освоении онлайн-курса.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-016.pdf",
+        "preview": "assets/images/portfolio/document-016.webp",
+        "filename": "Добро.Университет — Онлайн-курс для организаторов волонтерской деятельности (№1461569).pdf",
+        "sha256": "b7395d2ae631b0ceddfd6b1683cf47165fe7b308f4a5f3c25da99fe8180f08f4"
+      }
+    ]
+  },
+  {
+    "id": "achievement-017",
+    "title": "Основные компетенции волонтера",
+    "organizer": "Добро.Университет",
+    "year": "2024",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Сертификат об успешном освоении онлайн-курса.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-017.pdf",
+        "preview": "assets/images/portfolio/document-017.webp",
+        "filename": "Добро.Университет — Основные компетенции волонтера (№1411449).pdf",
+        "sha256": "51f31ef4eeac40d5a130d1db27309cfeb5270a334b6a5d53dad401b313cc6a46"
+      }
+    ]
+  },
+  {
+    "id": "achievement-018",
+    "title": "Основы волонтерства для начинающих",
+    "organizer": "Добро.Университет",
+    "year": "2024",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Сертификат об успешном освоении онлайн-курса.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-018.pdf",
+        "preview": "assets/images/portfolio/document-018.webp",
+        "filename": "Добро.Университет — Основы волонтерства для начинающих (№1411501).pdf",
+        "sha256": "d76b5961452f8cf2170cb5998d34616db0958c1062ee71893dbba9eadbf729a9"
+      }
+    ]
+  },
+  {
+    "id": "achievement-120",
+    "title": "Сертификат о защите проекта «Яндекс Карты в жизни человека»",
+    "organizer": "МБУ ДО «Центр детского творчества», Курск",
+    "year": "2024",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Защита проекта «Яндекс Карты в жизни человека» в рамках итоговой аттестации.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-120.pdf",
+        "preview": "assets/images/portfolio/document-120.webp",
+        "filename": "ЦДТ Курск — Сертификат о защите проекта «Яндекс Карты в жизни человека» (май 2024).pdf",
+        "sha256": "0f2db37cb413ed1e15dcc8318ebfb41ab679b7580575dd4b216456e0b2ae1224"
+      }
+    ]
+  },
+  {
+    "id": "achievement-043",
+    "title": "Сертификат участника",
+    "organizer": "Технологический диктант 2024",
+    "year": "2024",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-043.png",
+        "preview": "assets/images/portfolio/document-043.webp",
+        "filename": "Технологический диктант 2024 — Сертификат участника (№6-C-0163678).png",
+        "sha256": "7aedd7e2a50a16d1c81394428d218008f4a5cf7f31abe7c04d1db5f909cf7936"
+      }
+    ]
+  },
+  {
+    "id": "achievement-106",
+    "title": "Финансовая грамотность и предпринимательство",
+    "organizer": "Учи.ру",
+    "year": "2024",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-106.pdf",
+        "preview": "assets/images/portfolio/document-106.webp",
+        "filename": "Учи.ру — Финансовая грамотность и предпринимательство (№2403-3-8-24502475).pdf",
+        "sha256": "85d8ff22b6106accc652b5460ee3344494f28d15a8f0e2b26604ac2a57287d38"
+      }
+    ]
+  },
+  {
+    "id": "achievement-020",
+    "title": "Формирование комфортной городской среды",
+    "organizer": "Добро.Университет",
+    "year": "2024",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Сертификат об успешном освоении онлайн-курса.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-020.pdf",
+        "preview": "assets/images/portfolio/document-020.webp",
+        "filename": "Добро.Университет — Формирование комфортной городской среды (№1411534).pdf",
+        "sha256": "74e5d1625bd23b69a9966e850c30ac6e51de251e3c65a11de610f1d4ea8e54c5"
+      }
+    ]
+  },
+  {
+    "id": "achievement-013",
+    "title": "Школьный этап по физике, 9 класс, 20 из 30",
+    "organizer": "ВсОШ (Сириус)",
+    "year": "2024",
+    "category": "other",
+    "scope": "Личный документ",
+    "description": "Школьный этап, 9 класс. Результат: 20 из 30 баллов. Призовое место на скриншоте не указано.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-013.png",
+        "preview": "assets/images/portfolio/document-013.webp",
+        "filename": "ВсОШ (Сириус) — Школьный этап по физике, 9 класс, 20 из 30 (2024-10-11).png",
+        "sha256": "60ab93a7e2bd9c29ac76d00f42b5dcfcd7c991012ac1e8de1ad069af8191799a"
+      }
+    ]
+  },
+  {
+    "id": "achievement-005",
+    "title": "Этап №1, проход в следующий тур",
+    "organizer": "OLIMP-TEST.RU",
+    "year": "2024",
+    "category": "other",
+    "scope": "Личный документ",
+    "description": "22 балла при проходном балле 14. Выход в следующий тур; призовое место не указано.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-005.png",
+        "preview": "assets/images/portfolio/document-005.webp",
+        "filename": "OLIMP-TEST.RU — Этап №1, проход в следующий тур (2024-02-06).png",
+        "sha256": "75821000455d18f6a32ed39b8d7d70b3bea14b3c560f28eee82e2b137a40c2a1"
+      }
+    ]
+  },
+  {
+    "id": "achievement-034",
+    "title": "«Уютный Курск» — лучшие добровольческие практики",
+    "organizer": "Минстрой России",
+    "year": "2025",
+    "category": "thanks",
+    "scope": "Достижение проекта",
+    "description": "Проект «Уютный Курск» включён в перечень лучших добровольческих практик в сфере развития городской среды за 2024 год. Письмо Минстроя от 22.04.2025 № 11358-ОГ-00; описание проекта — страница 6 сборника.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-034.pdf",
+        "preview": "assets/images/portfolio/document-034.webp",
+        "filename": "Минстрой России — Письмо о включении проекта «Уютный Курск» в лучшие практики (№11358-ОГ-00).pdf",
+        "sha256": "7d042c2a69c9996a028e642ff704019ce4fdecfef6e8b20978cd777667c30e88"
+      },
+      {
+        "path": "assets/documents/portfolio/document-035.pdf",
+        "preview": "assets/images/portfolio/document-035.webp",
+        "filename": "Минстрой России — Сборник «Лучшие практики» за 2024 год (проект «Уютный Курск»).pdf",
+        "sha256": "1a7d9ecee4b3c8c3ec1403d231a5865062b0166b05fb46bb591e36f606f9227f"
+      }
+    ]
+  },
+  {
+    "id": "achievement-050",
+    "title": "Академия функциональной грамотности — 2025",
+    "organizer": "Учи.ру",
+    "year": "2025",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Сертификаты этапов и итоговых испытаний программы.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-050.pdf",
+        "preview": "assets/images/portfolio/document-050.webp",
+        "filename": "Учи.ру — Академия функциональной грамотности, 1-й этап (февраль 2025).pdf",
+        "sha256": "b83d5bef0729e7b729abf4c46cd5d934f7156a5eaf2ee63977fd0a6e1517fa0a"
+      },
+      {
+        "path": "assets/documents/portfolio/document-052.pdf",
+        "preview": "assets/images/portfolio/document-052.webp",
+        "filename": "Учи.ру — Академия функциональной грамотности, 2-й этап (март 2025).pdf",
+        "sha256": "a40a030019a4f91b3d5ce7528aebc2decf1faec7726e53fab2f4c4871b00ff84"
+      },
+      {
+        "path": "assets/documents/portfolio/document-053.pdf",
+        "preview": "assets/images/portfolio/document-053.webp",
+        "filename": "Учи.ру — Академия функциональной грамотности, 3-й этап (апрель 2025).pdf",
+        "sha256": "4e7772f2fb5ccb1e436c955311df5adc92c90b0fbab53a9fafdd8ce732222137"
+      },
+      {
+        "path": "assets/documents/portfolio/document-055.pdf",
+        "preview": "assets/images/portfolio/document-055.webp",
+        "filename": "Учи.ру — Академия функциональной грамотности, 4-й этап (май 2025).pdf",
+        "sha256": "1e7172b2e0fdd14fe62f7089e15aa56e866495ea7d13d78ac0242db86992530a"
+      },
+      {
+        "path": "assets/documents/portfolio/document-056.pdf",
+        "preview": "assets/images/portfolio/document-056.webp",
+        "filename": "Учи.ру — Академия функциональной грамотности, Погружение в глобальные компетенции (май 2025).pdf",
+        "sha256": "33ce65f8263d012046e7e0a08986b21e504234b4d916de1728f626387ff0a27f"
+      }
+    ]
+  },
+  {
+    "id": "achievement-111",
+    "title": "Благодарственное письмо за помощь в организации Медиаинтенсива (29.11.2025)",
+    "organizer": "МБУ ДО «Центр детского творчества», Курск",
+    "year": "2025",
+    "category": "thanks",
+    "scope": "Личный документ",
+    "description": "За помощь в организации и освещении Медиаинтенсива. 29.11.2025.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-111.jpg",
+        "preview": "assets/images/portfolio/document-111.webp",
+        "filename": "ЦДТ Курск — Благодарственное письмо за помощь в организации Медиаинтенсива (29.11.2025).jpg",
+        "sha256": "c2d0b7e3b0e686e45228dd8015374b4969aa3032676752ccff08bd8361139d9f"
+      }
+    ]
+  },
+  {
+    "id": "achievement-061",
+    "title": "Ближе к дальнему, I тур",
+    "organizer": "Учи.ру",
+    "year": "2025",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-061.pdf",
+        "preview": "assets/images/portfolio/document-061.webp",
+        "filename": "Учи.ру — Ближе к дальнему, I тур (№2411-14-9-24502475).pdf",
+        "sha256": "40748db2db224e05bbd12a2af9fc2adf0d276bf93c6d87a92d65ec1e5839c285"
+      }
+    ]
+  },
+  {
+    "id": "achievement-062",
+    "title": "Ближе к дальнему, II тур",
+    "organizer": "Учи.ру",
+    "year": "2025",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Грамота по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-062.pdf",
+        "preview": "assets/images/portfolio/document-062.webp",
+        "filename": "Учи.ру — Ближе к дальнему, II тур (№2502-9-9-24502475).pdf",
+        "sha256": "ba147398f810d507b0f0594bb0be6f20087ec3385fa2f3bedf8aa26887d36e9d"
+      }
+    ]
+  },
+  {
+    "id": "achievement-007",
+    "title": "Всероссийский онлайн-зачет по финансовой грамотности (17.10.2025)",
+    "organizer": "Банк России",
+    "year": "2025",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Успешно пройден личный финансовый зачёт. Базовый уровень. 17.10.2025.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-007.pdf",
+        "preview": "assets/images/portfolio/document-007.webp",
+        "filename": "Банк России — Всероссийский онлайн-зачет по финансовой грамотности (17.10.2025).pdf",
+        "sha256": "255ddf6b5be1f150f10b005d5dcda700b0cb3617ac6102b9f09cf0b5d6df3043"
+      }
+    ]
+  },
+  {
+    "id": "achievement-038",
+    "title": "Грамота за успехи в учёбе, 9В класс (май 2025)_compressed",
+    "organizer": "СОШ №59 Курск",
+    "year": "2025",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "За успехи в учёбе и активное участие в жизни класса и школы. 9 «В» класс.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-038.pdf",
+        "preview": "assets/images/portfolio/document-038.webp",
+        "filename": "СОШ №59 Курск — Грамота за успехи в учёбе, 9В класс (май 2025)_compressed.pdf",
+        "sha256": "f9e747e29c88ae627cb76d5cf7dce5640e0fb500c9af4e45f9ed95f24d14c54d"
+      }
+    ]
+  },
+  {
+    "id": "achievement-117",
+    "title": "Грамота за успехи по программе «Медиашкола ДЮйМ»",
+    "organizer": "МБУ ДО «Центр детского творчества», Курск",
+    "year": "2025",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-117.pdf",
+        "preview": "assets/images/portfolio/document-117.webp",
+        "filename": "ЦДТ Курск — Грамота за успехи по программе «Медиашкола ДЮйМ» (май 2025).pdf",
+        "sha256": "f8eb90e23e49f8a5959142fdd408a0f8992f8ab5ad2353be19483b97ceacbe88"
+      }
+    ]
+  },
+  {
+    "id": "achievement-039",
+    "title": "Грамота, Олимпиадная подготовка",
+    "organizer": "Сахалинтех Алаид",
+    "year": "2025",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "За активное участие в жизни отряда. Направление «Олимпиадная подготовка».",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-039.jpeg",
+        "preview": "assets/images/portfolio/document-039.webp",
+        "filename": "Сахалинтех Алаид — Грамота, Олимпиадная подготовка (апрель 2025).jpeg",
+        "sha256": "9592cf7456d67b4c62ff47c8d1884f1b0fe673a293e5d84bb9a2c6eab0974c11"
+      }
+    ]
+  },
+  {
+    "id": "achievement-015",
+    "title": "Как НКО наладить сотрудничество со СМИ",
+    "organizer": "Добро.Университет",
+    "year": "2025",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Сертификат об успешном освоении онлайн-курса.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-015.pdf",
+        "preview": "assets/images/portfolio/document-015.webp",
+        "filename": "Добро.Университет — Как НКО наладить сотрудничество со СМИ (№1810315).pdf",
+        "sha256": "c1a9938f0f60feb996b32b977d4213163a587f476f3187672461aecae0749215"
+      }
+    ]
+  },
+  {
+    "id": "achievement-032",
+    "title": "Лауреат смены Дальнего",
+    "organizer": "Смена Дальнего",
+    "year": "2025",
+    "category": "other",
+    "scope": "Личный документ",
+    "description": "Фотография награды с надписью «Лауреат смены Дальнего». Апрель 2025.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-032.jpeg",
+        "preview": "assets/images/portfolio/document-032.webp",
+        "filename": "Лауреат смены Дальнего — Награда (апрель 2025).jpeg",
+        "sha256": "63fe210aebfc911e6147e565ccdadb6bd51af3fcaf85e346840c45e7af537895"
+      }
+    ]
+  },
+  {
+    "id": "achievement-036",
+    "title": "Лучший сайт, МХ «Картографический региональный Я-кластер» (2 место, 2025)",
+    "organizer": "Огни тайги XXXI",
+    "year": "2025",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "2-е место. Номинация «Лучший сайт», заочный этап. Сайт молодёжного холдинга «Картографический региональный Я-кластер».",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-036.pdf",
+        "preview": "assets/images/portfolio/document-036.webp",
+        "filename": "Огни тайги XXXI — Лучший сайт, МХ «Картографический региональный Я-кластер» (2 место, 2025).pdf",
+        "sha256": "172351fcf4f2e6a104c60617da9d5b220b83088cd48cac27542455f6ea32b886"
+      }
+    ]
+  },
+  {
+    "id": "achievement-066",
+    "title": "Марафон «Весеннее пробуждение»",
+    "organizer": "Учи.ру",
+    "year": "2025",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "За достижение цели в образовательном марафоне.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-066.pdf",
+        "preview": "assets/images/portfolio/document-066.webp",
+        "filename": "Учи.ру — Марафон «Весеннее пробуждение» (апрель 2025).pdf",
+        "sha256": "7544bf658bf5b932d1be8c61e6a0856fa114e1d20957bb98c367ff34d21cc298"
+      }
+    ]
+  },
+  {
+    "id": "achievement-069",
+    "title": "Марафон «Зимняя сказка»",
+    "organizer": "Учи.ру",
+    "year": "2025",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "За достижение цели в образовательном марафоне.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-069.pdf",
+        "preview": "assets/images/portfolio/document-069.webp",
+        "filename": "Учи.ру — Марафон «Зимняя сказка» (январь 2025).pdf",
+        "sha256": "ef26d7b9626836a7f23a01854e527dc23022fe3d861597d47a8f0b1021a07f1f"
+      }
+    ]
+  },
+  {
+    "id": "achievement-072",
+    "title": "Марафон «Мистические Бермуды», лучший результат",
+    "organizer": "Учи.ру",
+    "year": "2025",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Лучший результат в классе.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-072.pdf",
+        "preview": "assets/images/portfolio/document-072.webp",
+        "filename": "Учи.ру — Марафон «Мистические Бермуды», лучший результат (март 2025).pdf",
+        "sha256": "59fb728aff090eb8a5c8131821c20f8dae17a8a985226c309a74fc9c75522933"
+      }
+    ]
+  },
+  {
+    "id": "achievement-075",
+    "title": "Марафон «Остров сокровищ»",
+    "organizer": "Учи.ру",
+    "year": "2025",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "За достижение цели в образовательном марафоне.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-075.pdf",
+        "preview": "assets/images/portfolio/document-075.webp",
+        "filename": "Учи.ру — Марафон «Остров сокровищ» (февраль 2025).pdf",
+        "sha256": "fbb2ec69201d0f309c403756f728c014c59ac20256f0313f3b89e604431d2500"
+      }
+    ]
+  },
+  {
+    "id": "achievement-078",
+    "title": "Марафон «Поход за знаниями», лучший результат",
+    "organizer": "Учи.ру",
+    "year": "2025",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Лучший результат в классе.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-078.pdf",
+        "preview": "assets/images/portfolio/document-078.webp",
+        "filename": "Учи.ру — Марафон «Поход за знаниями», лучший результат (май 2025).pdf",
+        "sha256": "80344daa35203deb5711a0b5202f0d0de63108277f41e4025218c31716015466"
+      }
+    ]
+  },
+  {
+    "id": "achievement-079",
+    "title": "Марафон «Тропический Рай», лучший результат",
+    "organizer": "Учи.ру",
+    "year": "2025",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Лучший результат в классе.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-079.pdf",
+        "preview": "assets/images/portfolio/document-079.webp",
+        "filename": "Учи.ру — Марафон «Тропический Рай», лучший результат (март 2025).pdf",
+        "sha256": "7794c87d2d05b2e0a89712c369f8deca5c0d1519ea7ea5869a4079bd1eab420e"
+      }
+    ]
+  },
+  {
+    "id": "achievement-094",
+    "title": "Олимпиада «Наука вокруг нас»",
+    "organizer": "Учи.ру",
+    "year": "2025",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-094.pdf",
+        "preview": "assets/images/portfolio/document-094.webp",
+        "filename": "Учи.ру — Олимпиада «Наука вокруг нас» (№2504-7-9-24502475).pdf",
+        "sha256": "e802d7a13c5c0ba5e843e466d80872adc88a1bdd731b2122ff6fae0582765856"
+      }
+    ]
+  },
+  {
+    "id": "achievement-095",
+    "title": "Олимпиада по английскому языку, I тур",
+    "organizer": "Учи.ру",
+    "year": "2025",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-095.pdf",
+        "preview": "assets/images/portfolio/document-095.webp",
+        "filename": "Учи.ру — Олимпиада по английскому языку, I тур (№2504-5-9-24502475).pdf",
+        "sha256": "4f64b19cc414bfd67cfcb4b73f1f8c1caa45c4ccca90dffd6a7c4038a99932ad"
+      }
+    ]
+  },
+  {
+    "id": "achievement-099",
+    "title": "Олимпиада по математике, I тур",
+    "organizer": "Учи.ру",
+    "year": "2025",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-099.pdf",
+        "preview": "assets/images/portfolio/document-099.webp",
+        "filename": "Учи.ру — Олимпиада по математике, I тур (№2501-1-9-024502475).pdf",
+        "sha256": "e4485843ad9d81848d528393f5345f23f52e14d65e4f667161f31877d8ebae7b"
+      }
+    ]
+  },
+  {
+    "id": "achievement-101",
+    "title": "Олимпиада по окружающему миру и экологии",
+    "organizer": "Учи.ру",
+    "year": "2025",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-101.pdf",
+        "preview": "assets/images/portfolio/document-101.webp",
+        "filename": "Учи.ру — Олимпиада по окружающему миру и экологии (№2502-2-9-24502475).pdf",
+        "sha256": "f3a5f4194ea125c6e32334dbbd1aac8aca4d2930516967a4986f7f0ab49ec36b"
+      }
+    ]
+  },
+  {
+    "id": "achievement-121",
+    "title": "Сертификат о защите проекта МХ «Картографический региональный Яндекс-кластер»",
+    "organizer": "МБУ ДО «Центр детского творчества», Курск",
+    "year": "2025",
+    "category": "certificates",
+    "scope": "В соавторстве",
+    "description": "Защита проекта МХ «Картографический региональный Яндекс-кластер» в рамках итоговой аттестации. В соавторстве с Алёной Бугаенко.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-121.pdf",
+        "preview": "assets/images/portfolio/document-121.webp",
+        "filename": "ЦДТ Курск — Сертификат о защите проекта МХ «Картографический региональный Яндекс-кластер» (май 2025).pdf",
+        "sha256": "43d748481160d695cae1922bb6aaf85578eefa73c31f6cf7bdfe9319a07ed89d"
+      }
+    ]
+  },
+  {
+    "id": "achievement-009",
+    "title": "Сертификат опытного участника (16.01.2025)",
+    "organizer": "Билет в будущее",
+    "year": "2025",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-009.pdf",
+        "preview": "assets/images/portfolio/document-009.webp",
+        "filename": "Билет в будущее — Сертификат опытного участника (16.01.2025).pdf",
+        "sha256": "34016f5ecc6c93098693f3821a2c28de06b313549250509c6c94af917bc4a48d"
+      }
+    ]
+  },
+  {
+    "id": "achievement-019",
+    "title": "Социальное партнерство",
+    "organizer": "Добро.Университет",
+    "year": "2025",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Сертификат об успешном освоении онлайн-курса.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-019.pdf",
+        "preview": "assets/images/portfolio/document-019.webp",
+        "filename": "Добро.Университет — Социальное партнерство (№1810819).pdf",
+        "sha256": "4c6ccc39035290fab0f008ecee390cb8700ca97c6175e303376f38252089cb30"
+      }
+    ]
+  },
+  {
+    "id": "achievement-040",
+    "title": "Справка об участии в образовательной смене «Наука» (24.04.2025)",
+    "organizer": "Сахалинтех Алаид",
+    "year": "2025",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Участие в интенсивной образовательной смене «Наука», 6–24 апреля 2025 года. Справка об участии, не награда за победу.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-040.pdf",
+        "preview": "assets/images/portfolio/document-040.webp",
+        "filename": "Сахалинтех Алаид — Справка об участии в образовательной смене «Наука» (24.04.2025).pdf",
+        "sha256": "285870bd2958024a6dfecd5f7db89bff462a3eefc635228097dabb8f62fb855d"
+      }
+    ]
+  },
+  {
+    "id": "achievement-025",
+    "title": "Участие в V Всероссийском голосовании ФКГС 2025",
+    "organizer": "Добро.рф",
+    "year": "2025",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-025.jpg",
+        "preview": "assets/images/portfolio/document-025.webp",
+        "filename": "Добро.рф — Участие в V Всероссийском голосовании ФКГС 2025 (№8709620).jpg",
+        "sha256": "0b4a9deacbb42b9761343786135449cda9294e70314a54839ef29b2f338dcc53"
+      }
+    ]
+  },
+  {
+    "id": "achievement-107",
+    "title": "Финансовая грамотность и предпринимательство",
+    "organizer": "Учи.ру",
+    "year": "2025",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом по итогам олимпиады.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-107.pdf",
+        "preview": "assets/images/portfolio/document-107.webp",
+        "filename": "Учи.ру — Финансовая грамотность и предпринимательство (№2503-3-9-24502475).pdf",
+        "sha256": "d094b3affeeb6b42908b6d8088baba9fde6c779d784cb847f53429c4caf509b9"
+      }
+    ]
+  },
+  {
+    "id": "achievement-021",
+    "title": "Формирование комфортной городской среды",
+    "organizer": "Добро.Университет",
+    "year": "2025",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Сертификат об успешном освоении онлайн-курса.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-021.pdf",
+        "preview": "assets/images/portfolio/document-021.webp",
+        "filename": "Добро.Университет — Формирование комфортной городской среды (№1583520).pdf",
+        "sha256": "5d4c3cc6b4794a36bc07e79495b542f4b2512c1402ac3607b39d0fc6345881c6"
+      }
+    ]
+  },
+  {
+    "id": "achievement-012",
+    "title": "Школьный этап по английскому языку, 9–11 класс, 57 из 60",
+    "organizer": "ВсОШ (Сириус)",
+    "year": "2025",
+    "category": "other",
+    "scope": "Личный документ",
+    "description": "Школьный этап, 9–11 классы. Результат: 57 из 60 баллов. Призовое место на скриншоте не указано.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-012.png",
+        "preview": "assets/images/portfolio/document-012.webp",
+        "filename": "ВсОШ (Сириус) — Школьный этап по английскому языку, 9–11 класс, 57 из 60 (2025-10-13).png",
+        "sha256": "297329e64e125982cc3a68966251e54f71723e5832d67131490c24db04bcf488"
+      }
+    ]
+  },
+  {
+    "id": "achievement-006",
+    "title": "XXXII фестиваль «Огни тайги» — диплом II степени",
+    "organizer": "МОУДО «ЦДОД», г. Стрежевой",
+    "year": "2026",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом II степени за веб-сайт МХ «КРЯК». Заочное участие, номинация «Сайт».",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-006.jpg",
+        "preview": "assets/images/portfolio/document-006.webp",
+        "filename": "XO4JbsxR7oEReEf9xpeLAyOfPiV2d09BdoSkgm4rbmdorFSXzqZf1RREWWB1dK5dt-5vJMK7VxHuzg69zhjer_VF.jpg",
+        "sha256": "ed4225d6d5b5ebec3a4b6910d6305da01ffc2861ed2116d9ecad1f0cb7a50927"
+      }
+    ]
+  },
+  {
+    "id": "achievement-003",
+    "title": "«Безопасный интернет», I тур — победитель",
+    "organizer": "Учи.ру",
+    "year": "2026",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом победителя первого тура. Ноябрь 2026.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-003.pdf",
+        "preview": "assets/images/portfolio/document-003.webp",
+        "filename": "Diplom_Roman_Bugaenko_104141843.pdf",
+        "sha256": "0a76f566d48b485392a078ec5397a1713050912fd9fba79979d84d9ea2b29226"
+      }
+    ]
+  },
+  {
+    "id": "achievement-004",
+    "title": "«Сейм в кадре» — диплом II степени",
+    "organizer": "ТРК «Сейм»",
+    "year": "2026",
+    "category": "diplomas",
+    "scope": "Коллективное достижение",
+    "description": "Диплом II степени. Номинация «К 1000-летию Курска». В соавторстве с Марией Федосовой и Екатериной Карпенко. 21.11.2026.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-004.jpg",
+        "preview": "assets/images/portfolio/document-004.webp",
+        "filename": "Diplomy4.jpg",
+        "sha256": "79003ab7cb00ccbb0e27abc7079e87493fca8f7aec002984073cabc163b26d22"
+      }
+    ]
+  },
+  {
+    "id": "achievement-058",
+    "title": "Активный участник олимпиад 2026-2027",
+    "organizer": "Учи.ру",
+    "year": "2026–2027",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-058.pdf",
+        "preview": "assets/images/portfolio/document-058.webp",
+        "filename": "Учи.ру — Активный участник олимпиад 2026-2027 (№2627-3-11-104141843).pdf",
+        "sha256": "c96a3b5a934f60b21b6b46e57f76a685b07308efe57396b03b389bc609e69115"
+      }
+    ]
+  },
+  {
+    "id": "achievement-059",
+    "title": "Ближе к Дальнему, I тур",
+    "organizer": "Учи.ру",
+    "year": "2026",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Похвальная грамота. Первый тур, январь 2026.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-059.pdf",
+        "preview": "assets/images/portfolio/document-059.webp",
+        "filename": "Учи.ру — Ближе к Дальнему, I тур (№2511-16-10-104141843).pdf",
+        "sha256": "9843ea8b4be8f4aa437b9ab01c116c990ba729b36770f91693ed16240daa274e"
+      }
+    ]
+  },
+  {
+    "id": "achievement-113",
+    "title": "В гостях у сказки, «Золотая гостья улицы Ленина» (лауреат III степени, март 2026)",
+    "organizer": "МБУ ДО «Центр детского творчества», Курск",
+    "year": "2026",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Лауреат III степени. Работа «Золотая гостья улицы Ленина», номинация «Фотомонтаж», 16–17 лет.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-113.jpg",
+        "preview": "assets/images/portfolio/document-113.webp",
+        "filename": "ЦДТ Курск — В гостях у сказки, «Золотая гостья улицы Ленина» (лауреат III степени, март 2026).jpg",
+        "sha256": "3462ec0805c3644810189374b8b0d241e31bcdf0db0ab7e983532d9ec111d9cd"
+      }
+    ]
+  },
+  {
+    "id": "achievement-023",
+    "title": "Волонтерское сопровождение голосования ФКГС 2026",
+    "organizer": "Добро.рф",
+    "year": "2026",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-023.png",
+        "preview": "assets/images/portfolio/document-023.webp",
+        "filename": "Добро.рф — Волонтерское сопровождение голосования ФКГС 2026 (№11076538).png",
+        "sha256": "1d9a5b1a47742a97da5b66cdd01dfdd2f98cac2e662c644b376bf56aa4d92453"
+      }
+    ]
+  },
+  {
+    "id": "achievement-119",
+    "title": "Медиаинтенсив «Медиапортфель начинающего журналиста», кибербезопасность (26.02.2026)",
+    "organizer": "МБУ ДО «Центр детского творчества», Курск",
+    "year": "2026",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Участие в образовательной программе, мастер-классе по кибербезопасности и основам фактчекинга. 26.02.2026.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-119.jpg",
+        "preview": "assets/images/portfolio/document-119.webp",
+        "filename": "ЦДТ Курск — Медиаинтенсив «Медиапортфель начинающего журналиста», кибербезопасность (26.02.2026).jpg",
+        "sha256": "8deaf3961f48634b3e421f580c6e0f847602f35752b031fd87ebc80833f619d3"
+      }
+    ]
+  },
+  {
+    "id": "achievement-124",
+    "title": "Олимпиада «Звезда», заключительный этап, Естественные науки",
+    "organizer": "ЮЗГУ",
+    "year": "2026",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Сертификат участника заключительного этапа олимпиады «Звезда». Профиль «Естественные науки». Февраль 2026.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-124.pdf",
+        "preview": "assets/images/portfolio/document-124.webp",
+        "filename": "ЮЗГУ — Олимпиада «Звезда», заключительный этап, Естественные науки (февраль 2026).pdf",
+        "sha256": "424b8403b0bccc0c3305f96c526be2fa9ade7e1621b0eb9bad4c05dc9a52791d"
+      }
+    ]
+  },
+  {
+    "id": "achievement-096",
+    "title": "Олимпиада по информатике, I тур",
+    "organizer": "Учи.ру",
+    "year": "2026",
+    "category": "diplomas",
+    "scope": "Личный документ",
+    "description": "Диплом победителя первого тура. Сентябрь 2026.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-096.pdf",
+        "preview": "assets/images/portfolio/document-096.webp",
+        "filename": "Учи.ру — Олимпиада по информатике, I тур (№2608-11-11-104141843).pdf",
+        "sha256": "010c7d629f386200f5f817d2db80fd9fd7ff19cca06c4c6ef4a507a9940506f5"
+      }
+    ]
+  },
+  {
+    "id": "achievement-026",
+    "title": "Сертификат об окончании 960-часового курса английского языка",
+    "organizer": "ЧУДПО «Дом Знаний»",
+    "year": "2026",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Окончен 960-часовой курс английского языка в 2023–2026 учебных годах.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-026.pdf",
+        "preview": "assets/images/portfolio/document-026.webp",
+        "filename": "Дом знаний — Сертификат об окончании 960-часового курса английского языка (июль 2026).pdf",
+        "sha256": "edb2f46f186d7309db6b83c10913987561394e28615d74a8b3b41a102566e8f8"
+      }
+    ]
+  },
+  {
+    "id": "achievement-022",
+    "title": "Формирование комфортной городской среды 2026",
+    "organizer": "Добро.Университет",
+    "year": "2026",
+    "category": "certificates",
+    "scope": "Личный документ",
+    "description": "Сертификат об успешном освоении онлайн-курса.",
+    "documents": [
+      {
+        "path": "assets/documents/portfolio/document-022.pdf",
+        "preview": "assets/images/portfolio/document-022.webp",
+        "filename": "Добро.Университет — Формирование комфортной городской среды 2026 (№1979753).pdf",
+        "sha256": "52803a5c8c5757f0514d6e5e3fd437fe5cc2c69f16b865b8fcd80ec692141a1e"
+      }
+    ]
+  }
+]

@@ -5,7 +5,7 @@ from urllib.parse import urlsplit, unquote
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = ['index', 'about', 'activity', 'education', 'games', 'movies']
+PAGES = ['index', 'about', 'activity', 'education', 'games', 'movies', 'portfolio']
 VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
 
 
