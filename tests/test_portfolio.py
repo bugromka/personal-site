@@ -80,7 +80,9 @@ class PortfolioTests(unittest.TestCase):
             description = self.by_id[key]['description']
             self.assertIn('в рамках подведения итогов года в Центре детского творчества.', description)
             self.assertNotIn('итоговой аттестации', description)
+        self.assertEqual(self.by_id['achievement-040']['title'], 'Справка об участии в образовательной смене по направлению «Наука» в Южно-Сахалинске (24.04.2025)')
         science = self.by_id['achievement-040']['description']
+        self.assertIn('по направлению «Наука» в Южно-Сахалинске', science)
         self.assertIn('10–24 апреля 2025 года', science)
         self.assertNotIn('6–24', science)
         school = self.by_id['achievement-038']
