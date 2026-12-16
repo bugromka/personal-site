@@ -49,13 +49,44 @@ class PortfolioTests(unittest.TestCase):
         self.assertEqual(entry(35)['year'], '2025')
 
     def test_categories_and_chronology(self):
-        categories = {'diplomas', 'thanks', 'certificates', 'other'}
+        categories = {'media', 'urban-volunteering', 'it', 'olympiads', 'learning'}
         self.assertEqual({entry['category'] for entry in self.entries}, categories)
-        years = [int(x['year'][:4]) if x['year'][:4].isdigit() else 0 for x in self.entries]
-        self.assertEqual(years, sorted(years))
+        groups = json.loads((ROOT / 'assets/documents/portfolio/groups.json').read_text())
+        self.assertEqual(len({g['id'] for g in groups}), len(groups))
+        self.assertEqual({entry['group'] for entry in self.entries}, {g['id'] for g in groups})
+        self.assertEqual(len(self.doc.select('section', **{'class': 'portfolio-group'})), len(groups))
+        for group in groups:
+            members = [entry for entry in self.entries if entry['group'] == group['id']]
+            self.assertTrue(all(entry['category'] == group['category'] for entry in members))
+            years = [int(x['year'][:4]) if x['year'][:4].isdigit() else 0 for x in members]
+            self.assertEqual(years, sorted(years))
+            positions = [self.html.index('id="' + entry['id'] + '"') for entry in members]
+            self.assertEqual(positions, sorted(positions))
+            self.assertTrue(self.doc.select('h2', id='group-' + group['id']))
+        for old_type in ['diplomas', 'thanks', 'certificates', 'other']:
+            self.assertFalse(self.doc.select('button', **{'data-filter': old_type}))
+        for group_id, ids in {'ogni-taigi': [6, 36], 'safe-internet': [3, 88, 89, 90], 'closer-far-east': [59, 60, 61, 62], 'functional-literacy': [49, 50]}.items():
+            self.assertEqual({self.by_id[f'achievement-{i:03}']['group'] for i in ids}, {group_id})
         for category in categories | {'all'}:
             self.assertTrue(self.doc.select('button', **{'data-filter': category}))
         self.assertIn('Здесь собраны мои дипломы, грамоты, благодарственные письма и сертификаты. Это признание работы в медиа, урбанистике и IT. 🏆', self.html)
+
+    def test_owner_corrections(self):
+        project = self.by_id['achievement-121']['description']
+        self.assertIn('Молодёжный холдинг', project)
+        self.assertIn('В соавторстве с Анной Вяликовой.', project)
+        self.assertNotIn('Алён', project)
+        for key in ['achievement-120', 'achievement-121']:
+            description = self.by_id[key]['description']
+            self.assertIn('в рамках подведения итогов года в Центре детского творчества.', description)
+            self.assertNotIn('итоговой аттестации', description)
+        science = self.by_id['achievement-040']['description']
+        self.assertIn('10–24 апреля 2025 года', science)
+        self.assertNotIn('6–24', science)
+        school = self.by_id['achievement-038']
+        self.assertEqual(school['title'], 'Грамота за успехи в учёбе, 9В класс (май 2025)')
+        self.assertNotIn('compressed', school['title'])
+        self.assertNotIn('активное участие', school['description'])
 
     def test_reproducible_render(self):
         subprocess.run(['python3', 'scripts/build_portfolio.py'], cwd=ROOT, check=True)
