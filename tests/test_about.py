@@ -34,6 +34,11 @@ class AboutTests(unittest.TestCase):
         self.assertNotIn('прияинам', self.html)
         self.assertIn('по разным причинам', self.html)
 
+    def test_no_name_subtitle(self):
+        self.assertFalse(self.doc.select('span', **{'class': 'page-name'}))
+        self.assertIn('<h1 class="section__title">Обо мне</h1>', self.html)
+        self.assertIn('<strong>Бугаенко Роман Сергеевич</strong>', self.html)
+
     def test_biography_metadata(self):
         for attrs in [{'name': 'description'}, {'property': 'og:description'}]:
             content = self.doc.select('meta', **attrs)[0]['content']
