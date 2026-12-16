@@ -1,0 +1,227 @@
+[
+  {
+    "id": "ogni-taigi",
+    "title": "Фестиваль «Огни тайги»",
+    "category": "media"
+  },
+  {
+    "id": "seim",
+    "title": "«Сейм в кадре»",
+    "category": "media"
+  },
+  {
+    "id": "svetlyachok",
+    "title": "Журнал «Светлячок»",
+    "category": "media"
+  },
+  {
+    "id": "media-battle",
+    "title": "МЕДИАбатл",
+    "category": "media"
+  },
+  {
+    "id": "media-intensive",
+    "title": "Медиаинтенсив",
+    "category": "media"
+  },
+  {
+    "id": "fairy-tale",
+    "title": "«В гостях у сказки»",
+    "category": "media"
+  },
+  {
+    "id": "family-media",
+    "title": "«Дело-то семейное!»",
+    "category": "media"
+  },
+  {
+    "id": "art-contests",
+    "title": "Творческие конкурсы",
+    "category": "media"
+  },
+  {
+    "id": "creative-education",
+    "title": "Медиашкола «ДЮйМ» и студия «АРТ»",
+    "category": "media"
+  },
+  {
+    "id": "mapping-projects",
+    "title": "Картографические проекты",
+    "category": "urban-volunteering"
+  },
+  {
+    "id": "cozy-kursk",
+    "title": "«Уютный Курск»",
+    "category": "urban-volunteering"
+  },
+  {
+    "id": "urban-environment",
+    "title": "Формирование комфортной городской среды",
+    "category": "urban-volunteering"
+  },
+  {
+    "id": "volunteer-courses",
+    "title": "Добро.Университет — волонтёрство и партнёрство",
+    "category": "urban-volunteering"
+  },
+  {
+    "id": "cleanup",
+    "title": "«Мы за чистоту»",
+    "category": "urban-volunteering"
+  },
+  {
+    "id": "web-programming",
+    "title": "«Код будущего» — Web-программирование",
+    "category": "it"
+  },
+  {
+    "id": "digital-lesson",
+    "title": "«Урок Цифры»",
+    "category": "it"
+  },
+  {
+    "id": "digital-dictation",
+    "title": "Цифровой и технологический диктанты",
+    "category": "it"
+  },
+  {
+    "id": "safe-internet",
+    "title": "Олимпиада «Безопасный интернет»",
+    "category": "olympiads"
+  },
+  {
+    "id": "safe-roads",
+    "title": "Олимпиада «Безопасные дороги»",
+    "category": "olympiads"
+  },
+  {
+    "id": "closer-far-east",
+    "title": "Олимпиада «Ближе к Дальнему»",
+    "category": "olympiads"
+  },
+  {
+    "id": "mathematics",
+    "title": "Олимпиады по математике — Учи.ру",
+    "category": "olympiads"
+  },
+  {
+    "id": "bricsmath",
+    "title": "Международная олимпиада BRICSMATH.COM+",
+    "category": "olympiads"
+  },
+  {
+    "id": "ecology",
+    "title": "Олимпиады по экологии и окружающему миру",
+    "category": "olympiads"
+  },
+  {
+    "id": "financial-literacy",
+    "title": "Финансовая грамотность и предпринимательство",
+    "category": "olympiads"
+  },
+  {
+    "id": "culture",
+    "title": "Олимпиада «Культура вокруг нас»",
+    "category": "olympiads"
+  },
+  {
+    "id": "science-around",
+    "title": "Олимпиада «Наука вокруг нас»",
+    "category": "olympiads"
+  },
+  {
+    "id": "informatics",
+    "title": "Олимпиада по информатике — Учи.ру",
+    "category": "olympiads"
+  },
+  {
+    "id": "english-olympiad",
+    "title": "Олимпиада по английскому языку — Учи.ру",
+    "category": "olympiads"
+  },
+  {
+    "id": "russian-olympiad",
+    "title": "Олимпиада по русскому языку — Учи.ру",
+    "category": "olympiads"
+  },
+  {
+    "id": "school-olympiad",
+    "title": "Всероссийская олимпиада школьников — школьный этап",
+    "category": "olympiads"
+  },
+  {
+    "id": "star",
+    "title": "Олимпиада «Звезда»",
+    "category": "olympiads"
+  },
+  {
+    "id": "olimp-test",
+    "title": "OLIMP-TEST.RU",
+    "category": "olympiads"
+  },
+  {
+    "id": "quizzes",
+    "title": "Краеведческие викторины — Учи.ру",
+    "category": "olympiads"
+  },
+  {
+    "id": "olympiad-participation",
+    "title": "Участие в олимпиадах — Учи.ру",
+    "category": "olympiads"
+  },
+  {
+    "id": "spring-marathon",
+    "title": "Марафон «Весеннее пробуждение»",
+    "category": "learning"
+  },
+  {
+    "id": "bermuda-marathon",
+    "title": "Марафон «Мистические Бермуды»",
+    "category": "learning"
+  },
+  {
+    "id": "knowledge-marathon",
+    "title": "Марафон «Поход за знаниями»",
+    "category": "learning"
+  },
+  {
+    "id": "treasure-marathon",
+    "title": "Марафон «Остров сокровищ»",
+    "category": "learning"
+  },
+  {
+    "id": "hawaii-marathon",
+    "title": "Марафон «Цветущие Гавайи»",
+    "category": "learning"
+  },
+  {
+    "id": "other-marathons",
+    "title": "Другие образовательные марафоны — Учи.ру",
+    "category": "learning"
+  },
+  {
+    "id": "functional-literacy",
+    "title": "Академия функциональной грамотности",
+    "category": "learning"
+  },
+  {
+    "id": "english-course",
+    "title": "Английский язык — «Дом Знаний»",
+    "category": "learning"
+  },
+  {
+    "id": "career-guidance",
+    "title": "«Билет в будущее»",
+    "category": "learning"
+  },
+  {
+    "id": "science-session",
+    "title": "Образовательная смена «Наука»",
+    "category": "learning"
+  },
+  {
+    "id": "school-learning",
+    "title": "Школьная учёба",
+    "category": "learning"
+  }
+]

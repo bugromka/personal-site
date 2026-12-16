@@ -68,12 +68,14 @@ const pages = ["index", "about", "activity", "education", "games", "movies", "po
     assert.equal(await p.locator(".portfolio-card:visible").count(), 110);
     for (const theme of ["light", "dark"]) {
       await p.evaluate((value) => { document.documentElement.dataset.theme = value; }, theme);
-      for (const category of ["diplomas", "thanks", "certificates", "other", "all"]) {
+      for (const category of ["media", "urban-volunteering", "it", "olympiads", "learning", "all"]) {
         const button = p.locator(`[data-filter="${category}"]`);
         await button.focus();
         await p.keyboard.press("Enter");
         const expected = category === "all" ? 110 : await p.locator(`.portfolio-card[data-category="${category}"]`).count();
         assert.equal(await p.locator(".portfolio-card:visible").count(), expected);
+        const expectedGroups = category === "all" ? await p.locator(".portfolio-group").count() : await p.locator(`.portfolio-group[data-category="${category}"]`).count();
+        assert.equal(await p.locator(".portfolio-group:visible").count(), expectedGroups);
         assert.equal(await button.getAttribute("aria-pressed"), "true");
         assert.equal(await p.locator('.portfolio-filters [aria-pressed="true"]').count(), 1);
         assert((await p.locator(".portfolio-count").textContent()).startsWith(`Карточек: ${expected} ·`));
@@ -131,6 +133,7 @@ const pages = ["index", "about", "activity", "education", "games", "movies", "po
 
     await r.goto(`${base}/portfolio.html`);
     assert.equal(await r.locator(".portfolio-card:visible").count(), 110);
+    assert.equal(await r.locator(".portfolio-group:visible").count(), 45);
     assert.equal(await r.locator(".portfolio-filters").isVisible(), false);
     assert.equal(await r.locator(".portfolio-card__documents a").count(), 123);
 

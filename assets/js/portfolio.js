@@ -4,6 +4,7 @@
   if (!filters) return;
   var buttons = Array.from(filters.querySelectorAll("button[data-filter]"));
   var cards = Array.from(document.querySelectorAll(".portfolio-card"));
+  var groups = Array.from(document.querySelectorAll(".portfolio-group"));
   var count = document.querySelector(".portfolio-count");
   function select(category) {
     if (!buttons.some(function (button) { return button.dataset.filter === category; })) category = "all";
@@ -15,6 +16,9 @@
         shown += 1;
         documents += card.querySelectorAll(".portfolio-card__documents a").length;
       }
+    });
+    groups.forEach(function (group) {
+      group.hidden = category !== "all" && group.dataset.category !== category;
     });
     buttons.forEach(function (button) {
       button.setAttribute("aria-pressed", String(button.dataset.filter === category));
