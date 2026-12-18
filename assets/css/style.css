@@ -1010,3 +1010,50 @@ body {
 .biography-notes li { margin: 0 0 14px; padding-left: 4px; }
 .biography [id^="note-"], .biography [id^="ref-"] { scroll-margin-top: 210px; }
 .biography-notes li:target { background: var(--accent-soft); outline: 2px solid var(--border); }
+
+/* Энциклопедическая подача: должности и периоды, затем личные сведения. */
+.encyclopedia-page { background: var(--surface); }
+.encyclopedia-page .section__title {
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  font-size: 36px;
+}
+.encyclopedia-page .section__title::after { display: none; }
+.encyclopedia-page .biography-infobox { border-radius: 0; background: var(--bg); }
+.encyclopedia-page .biography-infobox__portrait img { border-radius: 0; }
+.biography-infobox__portrait figcaption {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+}
+.biography-office { border-top: 1px solid var(--border); text-align: center; }
+.biography .biography-office__title {
+  margin: 0;
+  padding: 10px 14px;
+  background: var(--accent-soft);
+  font-weight: 600;
+}
+.biography-office__title a { color: var(--accent-hover); text-decoration: none; }
+.biography-office__title a:hover { text-decoration: underline; }
+.biography .biography-office__period { margin: 0; padding: 8px 14px 12px; }
+.biography .biography-infobox__label {
+  margin: 0;
+  padding: 8px 14px;
+  border-top: 1px solid var(--border);
+  background: var(--accent-soft);
+  text-align: center;
+  font-weight: 600;
+}
+.encyclopedia-page .biography-toc { border-radius: 0; background: var(--bg); }
+.encyclopedia-page .biography h2 { margin-top: 40px; }
+.encyclopedia-page .biography-notes { columns: 2; column-gap: 36px; }
+.encyclopedia-page .biography-notes li { break-inside: avoid; }
+@media (max-width: 760px) {
+  .encyclopedia-page .section__title { font-size: 30px; }
+  .encyclopedia-page .biography-notes { columns: 1; }
+}

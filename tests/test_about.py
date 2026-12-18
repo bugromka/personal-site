@@ -12,10 +12,10 @@ class AboutTests(unittest.TestCase):
     def test_biography_structure(self):
         self.assertTrue(self.doc.select('article', **{'class': 'prose biography', 'aria-label': 'Биография Романа Бугаенко'}))
         self.assertEqual(len(self.doc.select('h2')), 6)
-        self.assertEqual(len(self.doc.select('h3')), 14)
-        for title in ['Биография', 'Общественная и проектная деятельность',
+        self.assertEqual(len(self.doc.select('h3')), 16)
+        for title in ['Биография', 'Основные направления деятельности',
                       'Конкурсы и общественное признание', 'Личная жизнь и взгляды',
-                      'Планы на будущее', 'Документы и примечания']:
+                      'Планы на будущее', 'Примечания']:
             self.assertIn(f'>{title}</h2>', self.html)
         for removed in ['Короткая история', 'Во что я верю', 'Как я работаю',
                         'Маленький факт', 'Искренность важнее формы', 'жизнь\n              города меняется']:
@@ -49,7 +49,7 @@ class AboutTests(unittest.TestCase):
         headings = self.doc.select('h2') + self.doc.select('h3')
         for heading in headings:
             self.assertTrue(self.doc.select('a', href='#' + heading['id']))
-        self.assertEqual(len(headings), 20)
+        self.assertEqual(len(headings), 22)
         self.assertNotIn('cite_note', self.html)
         self.assertNotIn('Материал из Википедии', self.html)
 
@@ -72,6 +72,18 @@ class AboutTests(unittest.TestCase):
         for file in ['027.pdf', '026.pdf', '040.pdf', '034.pdf', '035.pdf',
                      '120.pdf', '121.pdf', '036.pdf', '006.jpg', '004.jpg', '011.pdf', '124.pdf']:
             self.assertTrue(self.doc.select('a', href='assets/documents/portfolio/document-' + file))
+
+    def test_periods_and_offices(self):
+        self.assertTrue(self.doc.select('body', **{'class': 'encyclopedia-page'}))
+        self.assertEqual(len(self.doc.select('div', **{'class': 'biography-office'})), 4)
+        self.assertEqual(len(self.doc.select('p', **{'class': 'biography-office__period'})), 4)
+        for key in ['career-start', 'formation', 'aincrad', 'school-magazine', 'dyujm', 'bloggers-council']:
+            self.assertTrue(self.doc.select('h3', id=key))
+        keys = ['career-start', 'formation', 'aincrad', 'school-magazine', 'dyujm', 'bloggers-council']
+        positions = [self.html.index('<h3 id="' + key + '"') for key in keys]
+        self.assertEqual(positions, sorted(positions))
+        self.assertTrue(self.doc.select('h3', id='volunteering'))
+        self.assertTrue(self.doc.select('figcaption'))
 
     def test_biography_metadata(self):
         for attrs in [{'name': 'description'}, {'property': 'og:description'}]:
