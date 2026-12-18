@@ -78,6 +78,11 @@ const pages = ["index", "about", "activity", "education", "games", "movies", "po
       return heading.top >= document.querySelector(".site-header").getBoundingClientRect().bottom && heading.top < innerHeight;
     });
     assert.equal(await p.locator(".biography-infobox img").getAttribute("src"), "assets/images/avatar.jpg");
+    await p.locator("#ref-tsu").click();
+    await p.waitForFunction(() => location.hash === "#note-tsu");
+    assert.equal(await p.locator("#note-tsu a[href='#ref-tsu']").count(), 1);
+    await p.locator("#note-tsu a[href='#ref-tsu']").click();
+    await p.waitForFunction(() => location.hash === "#ref-tsu");
 
     // Category filters work with mouse and keyboard in both themes.
     await p.goto(`${base}/portfolio.html`);

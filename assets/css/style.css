@@ -963,7 +963,7 @@ body {
   padding: 12px 0;
   border-top: 1px solid var(--border);
 }
-.biography-infobox dt { font-weight: 600; }
+.biography-infobox dt { font-size: 13px; font-weight: 600; overflow-wrap: normal; }
 .biography-infobox dd { margin: 0; }
 .biography-infobox ul { margin: 0; padding-left: 16px; }
 .biography-infobox li + li { margin-top: 8px; }
@@ -990,7 +990,7 @@ body {
 .biography-toc a:hover { text-decoration: underline; }
 @media (max-width: 760px) {
   .biography { display: flex; flex-direction: column; }
-  .biography > p:first-of-type { order: -2; }
+  .biography > p:nth-of-type(-n+2) { order: -2; }
   .biography-infobox {
     float: none;
     order: -1;
@@ -1001,3 +1001,12 @@ body {
   .biography h2 { font-size: 26px; }
   .biography h2[id], .biography h3[id] { scroll-margin-top: 210px; }
 }
+
+.biography-ref { font-size: .75em; line-height: 0; margin-left: 3px; }
+.biography-ref a { text-decoration: none; white-space: nowrap; }
+.biography-ref a:hover { text-decoration: underline; }
+.biography-source-note { color: var(--muted); font-size: 14px; }
+.biography-notes { padding-left: 26px; font-size: 14px; line-height: 1.7; }
+.biography-notes li { margin: 0 0 14px; padding-left: 4px; }
+.biography [id^="note-"], .biography [id^="ref-"] { scroll-margin-top: 210px; }
+.biography-notes li:target { background: var(--accent-soft); outline: 2px solid var(--border); }
