@@ -63,6 +63,22 @@ const pages = ["index", "about", "activity", "education", "games", "movies", "po
         }
       }
     }
+    // The biography contents use native disclosure and real in-page anchors.
+    await p.goto(`${base}/about.html`);
+    const toc = p.locator(".biography-toc");
+    await toc.locator("summary").focus();
+    await p.keyboard.press("Enter");
+    assert.equal(await toc.getAttribute("open"), null);
+    await p.keyboard.press("Enter");
+    assert.notEqual(await toc.getAttribute("open"), null);
+    await p.locator('.biography-toc a[href="#projects"]').click();
+    await p.waitForFunction(() => location.hash === "#projects");
+    await p.waitForFunction(() => {
+      const heading = document.getElementById("projects").getBoundingClientRect();
+      return heading.top >= document.querySelector(".site-header").getBoundingClientRect().bottom && heading.top < innerHeight;
+    });
+    assert.equal(await p.locator(".biography-infobox img").getAttribute("src"), "assets/images/avatar.jpg");
+
     // Category filters work with mouse and keyboard in both themes.
     await p.goto(`${base}/portfolio.html`);
     assert.equal(await p.locator(".portfolio-card:visible").count(), 110);
@@ -131,6 +147,11 @@ const pages = ["index", "about", "activity", "education", "games", "movies", "po
     assert.equal(await r.locator(".theme-toggle").isVisible(), false);
     assert.equal(await r.locator("nav a").count(), 7);
 
+    await r.goto(`${base}/about.html`);
+    await r.locator('.biography-toc a[href="#education"]').click();
+    assert(r.url().endsWith("#education"));
+    await r.locator(".biography-toc summary").click();
+    assert.equal(await r.locator(".biography-toc").getAttribute("open"), null);
     await r.goto(`${base}/portfolio.html`);
     assert.equal(await r.locator(".portfolio-card:visible").count(), 110);
     assert.equal(await r.locator(".portfolio-group:visible").count(), 45);
@@ -155,7 +176,7 @@ const pages = ["index", "about", "activity", "education", "games", "movies", "po
     );
     assert.equal(errors.length, 0, errors.join("\n"));
     console.log(
-      "PASS: 7 pages × 4 widths × 2 themes, images, navigation, persistence, PDF download, portfolio filters, no JS, blocked storage.",
+      "PASS: 7 pages × 4 widths × 2 themes, images, navigation, persistence, PDF download, portfolio filters, biography contents, no JS, blocked storage.",
     );
   } finally {
     await browser.close();

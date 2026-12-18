@@ -10,12 +10,12 @@ class AboutTests(unittest.TestCase):
         cls.doc = Document(cls.html)
 
     def test_biography_structure(self):
-        self.assertTrue(self.doc.select('article', **{'class': 'prose', 'aria-label': 'Биография Романа Бугаенко'}))
+        self.assertTrue(self.doc.select('article', **{'class': 'prose biography', 'aria-label': 'Биография Романа Бугаенко'}))
         self.assertEqual(len(self.doc.select('h2')), 6)
         self.assertEqual(len(self.doc.select('h3')), 8)
         for title in ['Ранние годы и семья', 'Образование', 'Начало деятельности',
                       'Проектная деятельность', 'Личная жизнь и взгляды', 'Планы на будущее']:
-            self.assertIn(f'<h2>{title}</h2>', self.html)
+            self.assertIn(f'>{title}</h2>', self.html)
         for removed in ['Короткая история', 'Во что я верю', 'Как я работаю',
                         'Маленький факт', 'Искренность важнее формы', 'жизнь\n              города меняется']:
             self.assertNotIn(removed, self.html)
@@ -38,6 +38,19 @@ class AboutTests(unittest.TestCase):
         self.assertFalse(self.doc.select('span', **{'class': 'page-name'}))
         self.assertIn('<h1 class="section__title">Обо мне</h1>', self.html)
         self.assertIn('<strong>Бугаенко Роман Сергеевич</strong>', self.html)
+
+    def test_article_layout_and_contents(self):
+        self.assertTrue(self.doc.select('aside', **{'class': 'biography-infobox', 'aria-label': 'Основные сведения'}))
+        self.assertTrue(self.doc.select('img', src='assets/images/avatar.jpg'))
+        self.assertTrue(self.doc.select('time', datetime='2009-02-21'))
+        self.assertTrue(self.doc.select('details', **{'class': 'biography-toc'}))
+        self.assertTrue(self.doc.select('nav', **{'aria-label': 'Содержание биографии'}))
+        headings = self.doc.select('h2') + self.doc.select('h3')
+        for heading in headings:
+            self.assertTrue(self.doc.select('a', href='#' + heading['id']))
+        self.assertEqual(len(headings), 14)
+        self.assertNotIn('cite_note', self.html)
+        self.assertNotIn('Материал из Википедии', self.html)
 
     def test_biography_metadata(self):
         for attrs in [{'name': 'description'}, {'property': 'og:description'}]:

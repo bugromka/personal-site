@@ -908,3 +908,96 @@ body {
   line-height: 1.4;
   color: var(--accent-hover);
 }
+
+/* ---------- Биографическая статья ---------- */
+.biography {
+  display: flow-root;
+  max-width: none;
+}
+.biography > p { line-height: 1.75; }
+.biography h2 {
+  display: flow-root;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+.biography h3 { margin: 28px 0 14px; font-size: 20px; line-height: 1.4; }
+.biography h2[id], .biography h3[id] { scroll-margin-top: 160px; }
+.biography-infobox {
+  float: right;
+  width: 304px;
+  margin: 0 0 28px 32px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  font-size: 14px;
+  line-height: 1.5;
+  overflow: hidden;
+}
+.biography .biography-infobox__name {
+  margin: 0;
+  padding: 14px 18px;
+  background: var(--accent-soft);
+  color: var(--accent-hover);
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.biography-infobox__portrait { margin: 16px; }
+.biography-infobox__portrait img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.biography-infobox__facts { margin: 0; padding: 0 16px 8px; }
+.biography-infobox__facts > div {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+}
+.biography-infobox dt { font-weight: 600; }
+.biography-infobox dd { margin: 0; }
+.biography-infobox ul { margin: 0; padding-left: 16px; }
+.biography-infobox li + li { margin-top: 8px; }
+.biography-toc {
+  display: flow-root;
+  width: fit-content;
+  max-width: 100%;
+  margin: 28px 0 36px;
+  padding: 14px 20px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--surface);
+  font-size: 14px;
+}
+.biography-toc summary { font-weight: 700; cursor: pointer; }
+.biography-toc ol { margin: 10px 0 0; padding-left: 24px; }
+.biography-toc ol ol { margin-top: 4px; }
+.biography-toc ol { list-style: none; counter-reset: biography-item; }
+.biography-toc li { padding: 3px 0; counter-increment: biography-item; }
+.biography-toc li::marker { content: ""; }
+.biography-toc li > a::before { content: counters(biography-item, ".") " "; color: var(--muted); }
+.biography-toc li > a { display: inline-block; }
+.biography-toc a { text-decoration: none; }
+.biography-toc a:hover { text-decoration: underline; }
+@media (max-width: 760px) {
+  .biography { display: flex; flex-direction: column; }
+  .biography > p:first-of-type { order: -2; }
+  .biography-infobox {
+    float: none;
+    order: -1;
+    width: min(100%, 380px);
+    margin: 8px auto 24px;
+  }
+  .biography-toc { width: 100%; margin-top: 0; }
+  .biography h2 { font-size: 26px; }
+  .biography h2[id], .biography h3[id] { scroll-margin-top: 210px; }
+}
