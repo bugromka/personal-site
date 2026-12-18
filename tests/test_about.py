@@ -12,9 +12,10 @@ class AboutTests(unittest.TestCase):
     def test_biography_structure(self):
         self.assertTrue(self.doc.select('article', **{'class': 'prose biography', 'aria-label': 'Биография Романа Бугаенко'}))
         self.assertEqual(len(self.doc.select('h2')), 6)
-        self.assertEqual(len(self.doc.select('h3')), 8)
-        for title in ['Ранние годы и семья', 'Образование', 'Начало деятельности',
-                      'Проектная деятельность', 'Личная жизнь и взгляды', 'Планы на будущее']:
+        self.assertEqual(len(self.doc.select('h3')), 14)
+        for title in ['Биография', 'Общественная и проектная деятельность',
+                      'Конкурсы и общественное признание', 'Личная жизнь и взгляды',
+                      'Планы на будущее', 'Документы и примечания']:
             self.assertIn(f'>{title}</h2>', self.html)
         for removed in ['Короткая история', 'Во что я верю', 'Как я работаю',
                         'Маленький факт', 'Искренность важнее формы', 'жизнь\n              города меняется']:
@@ -48,9 +49,29 @@ class AboutTests(unittest.TestCase):
         headings = self.doc.select('h2') + self.doc.select('h3')
         for heading in headings:
             self.assertTrue(self.doc.select('a', href='#' + heading['id']))
-        self.assertEqual(len(headings), 14)
+        self.assertEqual(len(headings), 20)
         self.assertNotIn('cite_note', self.html)
         self.assertNotIn('Материал из Википедии', self.html)
+
+    def test_documented_details_and_references(self):
+        for fact in ['144 академических часа', 'четыре модуля по 36 часов',
+                     '960-часового курса', 'совместно с Анной Вяликовой',
+                     'С 10 по 24 апреля 2025 года', 'а не победу',
+                     'не к присуждению ему личной награды',
+                     'Марией Федосовой и Екатериной Карпенко',
+                     'не являются независимой проверкой всей биографии']:
+            self.assertIn(fact, self.html)
+        refs = self.doc.select('a')
+        references = [a for a in refs if a.get('id', '').startswith('ref-')]
+        self.assertEqual(len(references), 8)
+        for reference in references:
+            target = reference['href'][1:]
+            self.assertTrue(self.doc.select('li', id=target))
+            self.assertTrue(self.doc.select('a', href='#' + reference['id']))
+        self.assertTrue(self.doc.select('ol', **{'class': 'biography-notes'}))
+        for file in ['027.pdf', '026.pdf', '040.pdf', '034.pdf', '035.pdf',
+                     '120.pdf', '121.pdf', '036.pdf', '006.jpg', '004.jpg', '011.pdf', '124.pdf']:
+            self.assertTrue(self.doc.select('a', href='assets/documents/portfolio/document-' + file))
 
     def test_biography_metadata(self):
         for attrs in [{'name': 'description'}, {'property': 'og:description'}]:
