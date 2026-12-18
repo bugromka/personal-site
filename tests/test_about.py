@@ -85,6 +85,14 @@ class AboutTests(unittest.TestCase):
         self.assertTrue(self.doc.select('h3', id='volunteering'))
         self.assertTrue(self.doc.select('figcaption'))
 
+    def test_deniz_name_declension(self):
+        self.assertIn('от Дэниза Байрам', self.html)
+        self.assertIn('Близким другом считает Дэниза Байрам', self.html)
+        self.assertNotIn('от Дэниз Байрам', self.html)
+        self.assertNotIn('считает Дэниз Байрам', self.html)
+        self.assertNotIn('Байрама', self.html)
+        self.assertNotIn('Байрамом', self.html)
+
     def test_biography_metadata(self):
         for attrs in [{'name': 'description'}, {'property': 'og:description'}]:
             content = self.doc.select('meta', **attrs)[0]['content']
