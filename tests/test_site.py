@@ -185,6 +185,15 @@ class SiteTests(unittest.TestCase):
         self.assertIn('Основы математики для цифровых профессий', self.text['education'])
         self.assertTrue(self.docs['education'].select('a', href='https://practicum.yandex.ru/profile/math-foundations/'))
 
+    def test_poetry_author_page(self):
+        links = self.docs['index'].select('a', href='https://stihi.ru/avtor/bugromka')
+        self.assertEqual(len(links), 1)
+        self.assertEqual(links[0]['class'], 'card card--link')
+        self.assertEqual(links[0]['target'], '_blank')
+        self.assertIn('noopener', links[0]['rel'])
+        self.assertIn('<h3 class="card__title">Стихи.ру</h3>', self.text['index'])
+        self.assertTrue(self.docs['index'].select('img', src='assets/images/poetry.svg'))
+
     def test_x_contact_and_access_notice(self):
         self.assertTrue(self.docs['index'].select('a', href='https://x.com/bugromka', **{'aria-describedby': 'x-access-notice'}))
         self.assertTrue(self.docs['index'].select('p', id='x-access-notice'))
@@ -208,7 +217,7 @@ class SiteTests(unittest.TestCase):
         self.assertFalse((ROOT / 'blog.html').exists())
         for doc in self.docs.values():
             self.assertFalse(doc.select('a', href='blog.html'))
-        self.assertEqual(self.text['index'].count('class="card__title"'), 10)
+        self.assertEqual(self.text['index'].count('class="card__title"'), 11)
         pdf = ROOT / 'assets/documents/roman-bugaenko-resume.pdf'
         self.assertTrue(pdf.read_bytes().startswith(b'%PDF-'))
         self.assertTrue(self.docs['index'].select('a', href=str(pdf.relative_to(ROOT))))
